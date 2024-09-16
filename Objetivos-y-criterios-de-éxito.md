@@ -1,4 +1,4 @@
-#Objetivos:
+# Objetivos:
 
 
 - Mejorar la eficiencia operativa: El objetivo es crear un sistema que optimice los procesos de vigilancia y análisis de información en el contexto de la agricultura, brindando a los usuarios información clave de manera oportuna.​
@@ -14,7 +14,7 @@
 
 
 
-#Criterios de éxito:
+# Criterios de éxito:
 
 
 - Reducción de costos operativos en un x%.​
