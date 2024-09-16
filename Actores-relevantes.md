@@ -1,5 +1,5 @@
 # Actores Interiores
-* Administrador del Sistema(Unidad de Información de FIA)​
+* Administrador del Sistema(Unidad de Información de FIA)​ responsable de la administración y mantenimiento del sistema
 
 * Equipo de U31​, funcionan cómo colaboradores internos que apoyan la validación de fuentes y desarrollo de boletines
 
