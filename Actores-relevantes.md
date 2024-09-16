@@ -5,7 +5,7 @@
 
 * Ejecutivos de innovación de la Unidad de Programas y Proyectos​ supervisan la correcta integración de la información al sistema
 
-//Estas 3 entidades conforman el Equipo de Trabajo
+ // Estas 3 entidades conforman el Equipo de Trabajo //
 
 # Actores Exteriores
 * Usuarios​, definidos como todo aquel que quiera leer los boletines creados por el software
