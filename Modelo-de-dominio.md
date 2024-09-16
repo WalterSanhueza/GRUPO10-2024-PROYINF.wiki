@@ -1,2 +1,3 @@
 Modelo de dominio implementado:
-![image](https://github.com/user-attachments/assets/f946284b-79b6-441c-815d-201486fb4cee)
+
+![Modelo de dominio](https://github.com/user-attachments/assets/633d8466-6fba-4952-8cdb-6d16119526fb)
