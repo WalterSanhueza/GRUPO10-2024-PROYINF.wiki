@@ -3,9 +3,7 @@
 
 * Equipo de U31​, funcionan cómo colaboradores internos que apoyan la validación de fuentes y desarrollo de boletines
 
-* Ejecutivos de innovación de la Unidad de Programas y Proyectos​
-
-* Unidad de Desarrollo Territorial
+* Ejecutivos de innovación de la Unidad de Programas y Proyectos​ supervisan la correcta integración de la información al sistema
 
 # Actores Exteriores
 * Usuarios​, definidos como todo aquel que quiera leer los boletines creados por el software
