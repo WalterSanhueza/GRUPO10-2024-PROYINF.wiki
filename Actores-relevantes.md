@@ -8,12 +8,12 @@
 * Unidad de Desarrollo Territorial
 
 # Actores Exteriores
-* Usuarios​
+* Usuarios​, definidos como todo aquel que quiera leer los boletines creados por el software
 
-* Proveedores de Información​
+* Proveedores de Información​, como una entidad que proporciona los datos de distintas fuentes de información
 
-* Profesionales de Minagri, Corfo, Ministerio de Ciencias, Universidades, Empresas * Consultoras​
+* Profesionales de Minagri, Corfo, Ministerio de Ciencias, Universidades, Empresas * Consultoras​, solicitarían los boletines al software
 
-* Plataforma OPIA​
+* Plataforma OPIA​ que estará conectada con el software y se publicaran los boletines
 
-* Supervisores(Bibliotecóloga)
+* Supervisores(Bibliotecóloga) que se cercioraran de que el borrador del boletín este correcto
