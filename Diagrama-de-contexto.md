@@ -1,2 +1,3 @@
 Este es el diagrama de contexto:
-![image](https://github.com/user-attachments/assets/1fd3f0b5-44ba-4803-9a3f-ef62e3e1946f)
+
+![a](https://github.com/user-attachments/assets/914f179d-7b14-45a8-b8d4-c79c4b3faf38)
