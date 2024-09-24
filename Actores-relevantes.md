@@ -14,6 +14,4 @@
 
 * Profesionales de Minagri, Corfo, Ministerio de Ciencias, Universidades, Empresas * Consultoras​, solicitarían los boletines al software
 
-* Plataforma OPIA​ que estará conectada con el software y se publicaran los boletines
-
 * Supervisores(Bibliotecóloga) que se cercioraran de que el borrador del boletín este correcto
