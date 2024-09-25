@@ -1,6 +1,6 @@
 
 # Pedir boletín
-![image](https://github.com/user-attachments/assets/13d7947b-0a58-413a-af73-904f15fd63bd)
+![PEDIR](https://github.com/user-attachments/assets/c524f978-bdde-47e1-9273-8994b5d13cd0)
 # Revisar boletines
 ![BIBLIO](https://github.com/user-attachments/assets/0dd5e226-fa4b-48eb-988e-8de2a399f0b2)
 s/475e1ade-100a-4771-94af-a79564c55f6f)
