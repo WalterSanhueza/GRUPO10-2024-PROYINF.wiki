@@ -1,5 +1,5 @@
 
-# Revisar boletín
+# Revisar los boletines
 ![PEDIR](https://github.com/user-attachments/assets/c524f978-bdde-47e1-9273-8994b5d13cd0)
 # Pedir boletines
 ![BIBLIO](https://github.com/user-attachments/assets/0dd5e226-fa4b-48eb-988e-8de2a399f0b2)
