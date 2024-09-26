@@ -1,9 +1,9 @@
 
-# Revisar los boletines
+# HU001 Revisar los boletines
 ![PEDIR](https://github.com/user-attachments/assets/c524f978-bdde-47e1-9273-8994b5d13cd0)
-# Pedir boletines
+# HU002 Pedir boletines
 ![BIBLIO](https://github.com/user-attachments/assets/0dd5e226-fa4b-48eb-988e-8de2a399f0b2)
-# Crear usuarios
+# HU003 Crear usuarios
 ![image](https://github.com/user-attachments/assets/66a3b5a1-8f69-4ad3-9f5a-a4daf97132f2)
  
 
