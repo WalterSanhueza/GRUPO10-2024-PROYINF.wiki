@@ -3,7 +3,9 @@
 ![PEDIR](https://github.com/user-attachments/assets/c524f978-bdde-47e1-9273-8994b5d13cd0)
 # Pedir boletines
 ![BIBLIO](https://github.com/user-attachments/assets/0dd5e226-fa4b-48eb-988e-8de2a399f0b2)
-# Leer boletín?¿?¿? 
+# Leer boletín?¿?¿?
+![image](https://github.com/user-attachments/assets/66a3b5a1-8f69-4ad3-9f5a-a4daf97132f2)
+ 
 
 Este diagrama de secuencia representa el proceso por el que debe pasar un Cliente (Ministerio, Universidad, etc...)  al solicitar un boletín. Primero se debe pasar por un proceso de autenticación en la página de la Fía para que la interfaz enviada sea una en la que se le dé la opción de formular una solicitud. Esta parte la pensamos de manera similar a como funciona el Aula, pues al acceder a un curso en el que por ejemplo somos ayudantes tenemos una opción oculta para los usuarios normales que es "modo de edición". De esta manera, cuando el cliente se identifique tenga esta nueva pestaña "Solicitar un Boletín".
 
