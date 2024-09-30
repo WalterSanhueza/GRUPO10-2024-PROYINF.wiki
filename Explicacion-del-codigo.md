@@ -4,10 +4,10 @@
 ## HU002: Solicitar Boletin (1era Parte)
 ![1](https://github.com/user-attachments/assets/1552496b-3f60-4dba-89ed-5d5cbf7af4cf)
 
-## HU002: Revisar los boletines (2da Parte)
+## HU002: Solicitar boletines (2da Parte)
 ![2](https://github.com/user-attachments/assets/e52e7b4a-4153-46ff-9280-911739b73573)
 
-## HU002: Revisar los boletines (3ra Parte)
+## HU002: Solicitar boletines (3ra Parte)
 ![3](https://github.com/user-attachments/assets/51f1dc1b-bb7d-495a-a9d7-f6221d5763d5)
 
 ## HU003: Creacion de Usuario (1era Parte)
