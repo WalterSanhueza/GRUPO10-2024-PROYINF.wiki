@@ -2,7 +2,7 @@
 ![6](https://github.com/user-attachments/assets/78b12145-a0cd-458f-b7a3-6ca6ac40091c)
 
 ## HU002: Solicitar Boletin
-![2](https://github.com/user-attachments/assets/d5718c79-e352-4006-8e97-3914f71dee6d)
+![1](https://github.com/user-attachments/assets/1552496b-3f60-4dba-89ed-5d5cbf7af4cf)
 
 ## HU001: Revisar los boletines
 ![3](https://github.com/user-attachments/assets/51f1dc1b-bb7d-495a-a9d7-f6221d5763d5)
