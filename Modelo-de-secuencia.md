@@ -16,8 +16,6 @@ El diagrama de secuencia muestra el proceso de solicitud de un boletín por part
 ![image](https://github.com/user-attachments/assets/66a3b5a1-8f69-4ad3-9f5a-a4daf97132f2)
 
  Descripcion HUU03: 
-
-Para la creación del usuario. Este deberá enviar un formulario a la interfaz, la cual lo llevará hacia la Base de Datos (BDD). Allí se verificarán la validez de los datos. Dependiendo del caso, el registro puede ser exitoso o rechazado. En cualquier caso, se mandará la respuesta a la interfaz, la cual mostrará un mensaje al usuario indicando si su registro fue exitoso o no.
  
 Este diagrama de secuencia representa el proceso por el que debe pasar un Cliente (Ministerio, Universidad, etc...)  al solicitar un boletín. Primero se debe pasar por un proceso de autenticación en la página de la Fía para que la interfaz enviada sea una en la que se le dé la opción de formular una solicitud. Esta parte la pensamos de manera similar a como funciona el Aula, pues al acceder a un curso en el que por ejemplo somos ayudantes tenemos una opción oculta para los usuarios normales que es "modo de edición". De esta manera, cuando el cliente se identifique tenga esta nueva pestaña "Solicitar un Boletín".
 
