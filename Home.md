@@ -7,4 +7,5 @@ Los elementos trabajados son los siguientes:
 * [Diagrama de contexto](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Modelo-de-dominio)
 * [Diagrama de secuencia](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Modelo-de-secuencia)
+* [Explicación del codigo](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Explicacion-del-codigo)
 
