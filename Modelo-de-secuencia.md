@@ -1,7 +1,7 @@
 
 # HU001: Revisar los boletines
 ![PEDIR](https://github.com/user-attachments/assets/c524f978-bdde-47e1-9273-8994b5d13cd0)
-DESCRIPCION:
+Descripcion:
 
 Este diagrama de secuencia representa el proceso por el que pasara la entidad "Bibliotecóloga" al querer revisar un boletín. Primero de todo esta entidad podrá ver y acceder a una vista donde se le redireccionara a la interfaz de Revisión, luego se mostrara en pantalla todos los borradores de Boletines y la supervisora podrá acceder a cada uno, luego de revisar todo el contenido creado podrá tomar una decisión, si aprobar el borrador y actualizar su estado o rechazarlo y luego que se mande a recorrecion
 
