@@ -1,18 +1,21 @@
 
 # HU001: Revisar los boletines
 ![PEDIR](https://github.com/user-attachments/assets/c524f978-bdde-47e1-9273-8994b5d13cd0)
-Descripcion:
+Descripcion HU001:
 
 Este diagrama de secuencia representa el proceso por el que pasara la entidad "Bibliotecóloga" al querer revisar un boletín. Primero de todo esta entidad podrá ver y acceder a una vista donde se le redireccionara a la interfaz de Revisión, luego se mostrara en pantalla todos los borradores de Boletines y la supervisora podrá acceder a cada uno, luego de revisar todo el contenido creado podrá tomar una decisión, si aprobar el borrador y actualizar su estado o rechazarlo y luego que se mande a recorrecion
 
 # HU002: Pedir boletines
 ![BIBLIO](https://github.com/user-attachments/assets/0dd5e226-fa4b-48eb-988e-8de2a399f0b2)
 
-bbbbbbbb
+Descripcion HU002:
+
+Este 
+
 # HU003: Crear usuarios
 ![image](https://github.com/user-attachments/assets/66a3b5a1-8f69-4ad3-9f5a-a4daf97132f2)
 
- Descripcion: 
+ Descripcion HUU03: 
 
 Para la creación del usuario. Este deberá enviar un formulario a la interfaz, la cual lo llevará hacia la Base de Datos (BDD). Allí se verificarán la validez de los datos. Dependiendo del caso, el registro puede ser exitoso o rechazado. En cualquier caso, se mandará la respuesta a la interfaz, la cual mostrará un mensaje al usuario indicando si su registro fue exitoso o no.
  
