@@ -1,7 +1,7 @@
 ##  HU001: Revisar los boletines
 ![6](https://github.com/user-attachments/assets/78b12145-a0cd-458f-b7a3-6ca6ac40091c)
 
-## HU
+## HU002: Solicitar Boletin
 ![2](https://github.com/user-attachments/assets/d5718c79-e352-4006-8e97-3914f71dee6d)
 
 ## HU001: Revisar los boletines
