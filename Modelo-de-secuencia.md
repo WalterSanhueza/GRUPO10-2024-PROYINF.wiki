@@ -10,7 +10,7 @@ Este diagrama de secuencia representa el proceso por el que pasara la entidad "B
 
 Descripcion HU002:
 
-Este 
+El diagrama de secuencia muestra el proceso de solicitud de un boletín por parte de un cliente. El flujo comienza con el cliente autenticándose a través de una interfaz, que valida las credenciales con el Gestor de Clientes. Tras la autenticación exitosa, el cliente accede a la interfaz, llena un formulario y lo envía. El Sistema registra la solicitud y la guarda en la Base de Datos de Solicitudes (BDD). Finalmente, el sistema confirma al cliente que la solicitud ha sido procesada correctamente.
 
 # HU003: Crear usuarios
 ![image](https://github.com/user-attachments/assets/66a3b5a1-8f69-4ad3-9f5a-a4daf97132f2)
