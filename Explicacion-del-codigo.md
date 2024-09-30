@@ -12,7 +12,6 @@
 
 ## HU001: Revisar los boletines
 ![5](https://github.com/user-attachments/assets/ede0f481-ee70-4ca4-a7bf-91147720c3b1)
-![1](https://github.com/user-attachments/assets/1552496b-3f60-4dba-89ed-5d5cbf7af4cf)
 
 ## HU001: Revisar los boletines
 ![1](https://github.com/user-attachments/assets/1552496b-3f60-4dba-89ed-5d5cbf7af4cf)
