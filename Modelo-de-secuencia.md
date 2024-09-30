@@ -1,6 +1,9 @@
 
 # HU001: Revisar los boletines
 ![PEDIR](https://github.com/user-attachments/assets/c524f978-bdde-47e1-9273-8994b5d13cd0)
+DESCRIPCION:
+
+Este diagrama
 
 aaaaaaa
 # HU002: Pedir boletines
