@@ -9,6 +9,7 @@ aaaaaaa
 bbbbbbbb
 # HU003: Crear usuarios
 ![image](https://github.com/user-attachments/assets/66a3b5a1-8f69-4ad3-9f5a-a4daf97132f2)
+Descripcion:
 Para la creación del usuario. Este deberá enviar un formulario a la interfaz, la cual lo llevará hacia la Base de Datos (BDD). Allí se verificarán la validez de los datos. Dependiendo del caso, el registro puede ser exitoso o rechazado. En cualquier caso, se mandará la respuesta a la interfaz, la cual mostrará un mensaje al usuario indicando si su registro fue exitoso o no.
  
 
