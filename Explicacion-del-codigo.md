@@ -14,4 +14,5 @@
 ![5](https://github.com/user-attachments/assets/ede0f481-ee70-4ca4-a7bf-91147720c3b1)
 
 ## HU001: Creacion de Usuario (2da Parte)
-![2](https://github.com/user-attachments/assets/e52e7b4a-4153-46ff-9280-911739b73573)
+![4](https://github.com/user-attachments/assets/fa351bc3-ca70-42aa-bf0e-286254e4d59f)
+
