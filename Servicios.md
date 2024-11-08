@@ -1,4 +1,4 @@
-# Revisar solicitudes de Boletin
+# News API
 
 * **Como:** asistente del equipo de Trabajo encargado del desarrollo de los borradores
 
