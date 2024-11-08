@@ -7,7 +7,7 @@ News API es una API que permite acceder a noticias de múltiples fuentes y categ
 
 El llamado a la **News API** incluye varios parámetros de entrada, el URI de acceso, los verbos HTTP permitidos y los códigos de respuesta posibles.
 
-#### Entradas y salidas
+### Entradas y salidas
 
 - **Formato de respuesta**: Las respuestas de la API están en formato JSON e incluyen datos como el título de la noticia, la descripción, la URL, la fuente, y la fecha de publicación.
 
