@@ -7,7 +7,7 @@ News API es una API que permite acceder a noticias de múltiples fuentes y categ
 
 El llamado a la **News API** incluye varios parámetros de entrada, el URI de acceso, los verbos HTTP permitidos y los códigos de respuesta posibles.
 #### Entradas
-- **Parámetros**: Los parámetros comunes incluyen:
+- **Parámetros**: 
   - `q`: Término de búsqueda.
   - `from`: Fecha desde la cual buscar noticias (formato `YYYY-MM-DD`).
   - `sortBy`: Método de ordenamiento (ej., `popularity`, `relevancy`).
