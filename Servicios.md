@@ -11,8 +11,9 @@ El llamado a la **News API** incluye varios parámetros de entrada, el URI de ac
   - `q`: Término de búsqueda.
   - `from`: Fecha desde la cual buscar noticias (formato `YYYY-MM-DD`).
   - `sortBy`: Método de ordenamiento (ej., `popularity`, `relevancy`).
+  - `search`: Filtro de noticias con palabra clave (ej. `agriculture`).
   - `language`: Idioma de las noticias (ej., `en` para inglés).
-  - `apiKey`: Tu clave API personal.
+  - `apiKey`: La clave API personal.
 
 #### Salida
 - **Formato de respuesta**: Las respuestas de la API están en formato JSON e incluyen datos como el título de la noticia, la descripción, la URL, la fuente, y la fecha de publicación.
