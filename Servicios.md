@@ -23,6 +23,3 @@ El llamado a la **News API** incluye varios parámetros de entrada, el URI de ac
 
 ### Verbos HTTP
 - **GET**: La News API se accede mediante el método `GET`, ya que se trata de obtener datos de noticias.
-
-
-# Analisis de Resultado
