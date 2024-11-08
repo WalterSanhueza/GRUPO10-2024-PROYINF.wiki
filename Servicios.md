@@ -1,11 +1,7 @@
 # News API
 
-* **Como:** asistente del equipo de Trabajo encargado del desarrollo de los borradores
-
-* **Quiero:** revisar y modificar el estado de las solicitudes
-
-* **Para:** Asegurarme de que el contenido y los parametros de la solicitud  sean precisos y esten bien organizado antes de ponerse a crear el borrador 
-
+* La News API es una API que permite acceder a noticias de múltiples fuentes y categorías. Proporciona datos actualizados de titulares, artículos, y categorías como deportes, tecnología, política, entre otros. Esta API se usa generalmente para obtener información en tiempo real y analizar tendencias de noticias
+URL de la pagina: https://newsapi.org
 # Llamado a la API
 
 * **Criterios de Aceptación:**
