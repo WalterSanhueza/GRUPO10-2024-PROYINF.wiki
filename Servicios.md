@@ -20,7 +20,7 @@ El llamado a la **News API** incluye varios parámetros de entrada, el URI de ac
 
 ### URL
 - **URL Base**: `https://newsapi.org/v2/everything`
-- **Ejemplo de URL completo**: `https://newsapi.org/v2/everything?q=technology&from=2024-11-01&sortBy=popularity&language=en&apiKey=YOUR_API_KEY`
+- **Ejemplo de URL completo**: `https://newsapi.org/v2/everything?q=technology&from=2024-11-01&sortBy=popularity&search=chile&language=en&apiKey=YOUR_API_KEY`
 
 ### Verbos HTTP
 - **GET**: La News API se accede mediante el método `GET`, ya que se trata de obtener datos de noticias.
