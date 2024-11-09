@@ -27,3 +27,9 @@ El llamado a la **News API** incluye varios parámetros de entrada, el URI de ac
 - **GET**: La News API se accede mediante el método `GET`, ya que se trata de obtener datos de noticias.
 
 ### Códigos de respuesta
+
+- **200 OK**: La solicitud se procesó correctamente.
+- **400 Bad Request**: La solicitud tiene un formato incorrecto o falta algún parámetro obligatorio.
+- **401 Unauthorized**: La clave API es inválida o falta.
+- **429 Too Many Requests**: Se ha excedido el límite de solicitudes permitidas.
+- **500 Internal Server Error**: Error en el servidor de la News API.
