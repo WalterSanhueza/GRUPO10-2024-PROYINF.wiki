@@ -1,6 +1,5 @@
-Aquí tienes el texto formateado específicamente para incluirlo directamente en una Wiki de GitHub. Este formato usa Markdown, que es el lenguaje de marcado soportado en las Wikis de GitHub.
 
-```markdown
+
 # Resultados Finales
 
 ## Aspectos Trabajados
@@ -54,10 +53,3 @@ Cada aspecto trabajado está directamente relacionado con las Historias de Usuar
 | HU001                      | Revisar los borradores de los boletines     | Finalizada     | Gestión de Boletines       |
 | HU008                      | Revisar solicitudes de boletines            | Finalizada     | Gestión de Boletines       |
 
----
-
-### Nota
-Este documento refleja los avances alcanzados hasta la fecha. Los aspectos trabajados corresponden a funcionalidades críticas para el sistema y satisfacen las necesidades descritas en las Historias de Usuario documentadas.
-```
-
-Puedes copiar este texto y pegarlo directamente en una página de la Wiki de GitHub. Si necesitas algo más, como ejemplos adicionales o más secciones, ¡avísame!
