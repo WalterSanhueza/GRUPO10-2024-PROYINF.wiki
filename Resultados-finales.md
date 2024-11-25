@@ -1,7 +1,3 @@
-
-
-# Resultados Finales
-
 ## Aspectos Trabajados
 
 En esta sección se presentan los aspectos que lograron ser trabajados e implementados, los cuales están alineados con las Historias de Usuario (HU) documentadas en el proyecto. Cada aspecto representa una funcionalidad del sistema que ha sido finalizada y validada.
