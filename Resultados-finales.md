@@ -54,8 +54,8 @@ Cada aspecto trabajado está directamente relacionado con las Historias de Usuar
 
 ## ¿Logramos cumplir los objetivos planteados como grupo?
 
-**En resumidas cuentas, se cumplieron la mayoría de los objetivos, pues conforme avanzamos en los hitos comprendimos que el proyecto para efectos de este ramo iba más enfocado a desarrollar una página web con funcionalidades tales que ayudaran a agilizar las vistas de los actores principales y las historias de usuarios que existiesen, a comparación de uno de nuestros objetivos iniciales que nos dirigía a crear una IA de generación de boletines. Es por esto que, si bien como grupo creemos que este proyecto fue un éxito, todavía tiene espacio de mejora para el siguiente semestre continuarlo. Explicaremos a continuación como cumplimos cada objetivo.
-***
+En resumidas cuentas, se cumplieron la mayoría de los objetivos, pues conforme avanzamos en los hitos comprendimos que el proyecto para efectos de este ramo iba más enfocado a desarrollar una página web con funcionalidades tales que ayudaran a agilizar las vistas de los actores principales y resolver las historias de usuarios que planteásemos> > , a comparación de uno de nuestros objetivos iniciales que nos dirigía a crear una IA de generación de boletines. Es por esto que, si bien como grupo creemos que este proyecto fue un éxito, todavía tiene espacio de mejora para el siguiente semestre continuarlo. Explicaremos a continuación como cumplimos cada objetivo.
+
 
 ---
 
