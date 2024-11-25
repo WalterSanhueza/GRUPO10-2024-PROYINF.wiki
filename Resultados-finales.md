@@ -54,33 +54,26 @@ Cada aspecto trabajado está directamente relacionado con las Historias de Usuar
 
 ## ¿Logramos cumplir los objetivos planteados como grupo?
 
-En resumidas cuentas, se cumplieron la mayoría de los objetivos, pues conforme avanzamos en los hitos comprendimos que el proyecto para efectos de este ramo iba más enfocado a desarrollar una página web con funcionalidades tales que ayudaran a agilizar las vistas de los actores principales y resolver las historias de usuarios que planteásemos> > , a comparación de uno de nuestros objetivos iniciales que nos dirigía a crear una IA de generación de boletines. Es por esto que, si bien como grupo creemos que este proyecto fue un éxito, todavía tiene espacio de mejora para el siguiente semestre continuarlo. Explicaremos a continuación como cumplimos cada objetivo.
+En resumidas cuentas, se cumplieron la mayoría de los objetivos, pues conforme avanzamos en los hitos comprendimos que el proyecto para efectos de este ramo iba más enfocado a desarrollar una página web con funcionalidades tales que ayudaran a agilizar las vistas de los actores principales y resolver las historias de usuarios que planteásemos, a comparación de uno de nuestros objetivos iniciales que nos dirigía a crear una IA de generación de boletines. Es por esto que, si bien como grupo creemos que este proyecto fue un éxito. Todavía tiene espacio de mejora es cierto, pero eso se verá como continuación para el próximo semestre. 
+
+Explicaremos a continuación como cumplimos cada objetivo.
 
 
 ---
 
 
 1. **Mejorar la eficiencia operativa**  
-   El sistema desarrollado optimiza los procesos relacionados con la gestión de boletines. Las funcionalidades como el filtrado temático y la revisión de borradores agilizan la operación y aseguran un flujo de trabajo más eficiente.
+   El sistema desarrollado optimiza los procesos relacionados con la gestión de boletines. Dada las funcionalidades como el filtrado por temas y/o palabras clave, además de tener un apartado para la revisión de borradores que agilizan la operación y aseguran un flujo de trabajo más eficiente.
 
 2. **Facilitar la toma de decisiones**  
-   Proporciona a los usuarios información clave, seleccionada y organizada, permitiendo que los actores relevantes tomen decisiones estratégicas fundamentadas en datos confiables y actualizados.
+   Proporcionamos a los actores relevantes con información clave, seleccionada y organizada, permitiendo que se tomen decisiones estratégicas fundamentadas en datos confiables y actualizados. Esto puede verse, por ejemplo, en como las bibliotecólogas tendrán sus propias secciones para visualizar, editar, aceptar y denegar los borradores que sean generados.
 
 3. **Facilitar la navegación y recuperación de información**  
-   La interfaz del sistema es intuitiva, permitiendo a los usuarios buscar boletines de interés de manera eficiente, recuperarlos rápidamente mediante un sistema de clasificación temática y descargarlos sin complicaciones.
+Considerando el público objetivo que abarca usuarios como agricultores. Creemos que las interfaces de usuario son intuitivas y fáciles de usar, permitiendo buscar boletines de interés de manera eficiente, descargarlos sin necesidad de registrarse en el sistema y prevenimos cualquier acceso fuera de rol permitido para proteger nuestro modelo.
 
 4. **Generar y difundir boletines agrarios**  
-   A través de herramientas avanzadas, el sistema apoya la creación, revisión y distribución de boletines agrarios, fortaleciendo la posición del sector agrícola mediante la innovación tecnológica.
+   Si bien, no trabajamos realmente la parte de generar. A través de los demás objetivos podemos decir que, el sistema apoya la creación, revisión y distribución de boletines agrarios, fortaleciendo la posición del sector agrícola y fomentando la difusión de boletines.
 
----
-
-## Criterios de Éxito
-
-1. **Reducción de costos operativos**  
-   Aunque no se estableció un porcentaje exacto para medir el impacto, se logró reducir significativamente el tiempo y los recursos necesarios para la gestión manual de boletines.
-
-2. **Minimización de los tiempos de generación de boletines**  
-   Las herramientas automatizadas del sistema, como el filtrado y la clasificación temática, permiten reducir considerablemente los tiempos de creación y revisión, logrando un flujo de trabajo más ágil.
 
 ---
 
@@ -88,18 +81,17 @@ En resumidas cuentas, se cumplieron la mayoría de los objetivos, pues conforme 
 
 ### Factores Positivos:
 - **Colaboración efectiva del equipo:** La asignación de tareas basadas en las Historias de Usuario permitió un trabajo eficiente y enfocado.  
-- **Objetivos claros:** Los objetivos definidos al inicio proporcionaron un marco claro para el desarrollo del sistema.  
-- **Uso de tecnologías avanzadas:** La selección de tecnologías adecuadas facilitó la implementación de las funcionalidades y permitió un desarrollo ágil.  
+- **Objetivos de avance claros:** Por lo mismo, según avanzábamos en las HU estas nos proporcionaron un camino guía a través del desarrollo.  
+- **Uso de tecnologías:** La selección de tecnologías ya familiares facilitó la implementación de las funcionalidades y permitió un desarrollo ágil.  
 
 ### Factores a Mejorar:
-- **Definición de métricas específicas:** Hubiera sido ideal contar con valores cuantitativos iniciales (por ejemplo, un porcentaje de reducción de costos) para medir el impacto de manera más precisa.  
+- **Comunicación con el cliente:** Fue algo muy limitado, pues el cliente luego de la presentación apenas estuvo presente.
 - **Gestión del tiempo:** Si bien el proyecto cumplió sus objetivos, una planificación más detallada pudo haber optimizado el uso del tiempo para ciertos hitos.  
 
 ---
 
 ## Conclusión
 
-En base a los objetivos alcanzados y a los criterios de éxito evaluados, el proyecto puede considerarse un **éxito.**  
-Se lograron implementar todas las funcionalidades clave, alineadas con los objetivos iniciales y las necesidades del usuario final. Este sistema no solo mejora la eficiencia operativa, sino que también establece una base sólida para futuros desarrollos orientados al sector agrícola.
+En base a los objetivos alcanzados, el proyecto puede considerarse un **éxito.**  
+Se lograron implementar todas las funcionalidades clave, alineadas con los objetivos iniciales y las necesidades del usuario final. Este sistema no solo mejora la eficiencia operativa, sino que también establece una base sólida y escalable para futuros desarrollos orientados al sector agrícola.
 
-> 
