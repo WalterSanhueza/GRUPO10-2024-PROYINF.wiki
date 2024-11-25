@@ -54,11 +54,11 @@ Cada aspecto trabajado está directamente relacionado con las Historias de Usuar
 
 ## ¿Logramos cumplir los objetivos planteados como grupo?
 
-**Sí, consideramos que el proyecto fue un éxito.** A continuación, se detalla cómo los objetivos iniciales fueron abordados y los puntos clave que influyeron en el resultado del proyecto.
+**En resumidas cuentas, se cumplieron la mayoría de los objetivos, pues conforme avanzamos en los hitos comprendimos que el proyecto para efectos de este ramo iba más enfocado a desarrollar una página web con funcionalidades tales que ayudaran a agilizar las vistas de los actores principales y las historias de usuarios que existiesen, a comparación de uno de nuestros objetivos iniciales que nos dirigía a crear una IA de generación de boletines. Es por esto que, si bien como grupo creemos que este proyecto fue un éxito, todavía tiene espacio de mejora para el siguiente semestre continuarlo. Explicaremos a continuación como cumplimos cada objetivo.
+***
 
 ---
 
-## Evaluación de los Objetivos
 
 1. **Mejorar la eficiencia operativa**  
    El sistema desarrollado optimiza los procesos relacionados con la gestión de boletines. Las funcionalidades como el filtrado temático y la revisión de borradores agilizan la operación y aseguran un flujo de trabajo más eficiente.
@@ -102,3 +102,4 @@ Cada aspecto trabajado está directamente relacionado con las Historias de Usuar
 En base a los objetivos alcanzados y a los criterios de éxito evaluados, el proyecto puede considerarse un **éxito.**  
 Se lograron implementar todas las funcionalidades clave, alineadas con los objetivos iniciales y las necesidades del usuario final. Este sistema no solo mejora la eficiencia operativa, sino que también establece una base sólida para futuros desarrollos orientados al sector agrícola.
 
+> 
