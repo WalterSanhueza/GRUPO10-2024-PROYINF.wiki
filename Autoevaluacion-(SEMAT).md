@@ -1,6 +1,6 @@
 # Evaluación de estados SEMAT/Kernel Essence:
 
-### Alpha 1: prov1
+### Alpha 1: Stakeholder
 
 | **Fase/Etapa** | **Estado Actual**           | 
 |----------------------------|-----------------|
