@@ -18,4 +18,5 @@ Los elementos trabajados son los siguientes:
 * [Actualizacion de Integrantes](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Actualizacion-de-Integrantes)
 * [Identificacion del Proyecto]()
 * [Retrospectiva]()
+* [Riesgos]()
 
