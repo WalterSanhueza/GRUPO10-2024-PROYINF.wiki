@@ -11,7 +11,7 @@ Los elementos trabajados son los siguientes:
 * [Servicios](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Servicios)
 * [Resultados finales](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Resultados-finales)
 
-# Wiki Grupo 10
+# PARTE 2
 
 Los elementos trabajados son los siguientes:
 
