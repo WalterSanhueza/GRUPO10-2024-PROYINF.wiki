@@ -4,9 +4,9 @@
 
 | **Fase/Etapa** | **Estado Actual**           | 
 |----------------------------|-----------------|
-| ta weno                    | Superado        | 
-| HU002                      | Superado        | 
-| HU004                      | En progreso     | 
-| HU005                      | No abarcado     | 
-| HU001                      | No abarcado     | 
-| HU008                      | No abarcado     | 
+| Recognized                 | Superado        | 
+| Represented                | Superado        | 
+| Involved                   | En progreso     | 
+| In Agreement               | No abarcado     | 
+| Satisfied for Deployment   | No abarcado     | 
+| Satisfied in Use           | No abarcado     | 
