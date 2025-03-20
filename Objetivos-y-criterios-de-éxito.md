@@ -8,11 +8,3 @@ Se mantiene la estructura del equipo con los siguientes integrantes:
 - Matias Perez - 202187515-8
 
 
-
-# Criterios de éxito:
-
-
-- Reducción de costos operativos en un x%.​
-
-
-- Minimización de los Tiempos de generación de boletines.
