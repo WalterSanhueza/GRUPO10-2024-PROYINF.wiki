@@ -1,11 +1,11 @@
 # Evaluación de estados SEMAT/Kernel Essence:
 
-### Alpha 1: prov
+### Alpha 1: prov1
 
-| **ID Historia de Usuario** | **Título**                                   | 
+| **Estados** | **Título**                                   | 
 |----------------------------|----------------------------------------------|
-| HU003                      | Crear usuario                               | 
-| HU002                      | Solicitar boletines                         | 
+| ta weno                      | Superado                               | 
+| HU002                      | Superado                         | 
 | HU004                      | Filtrar boletines                           | 
 | HU005                      | Descargar boletines/borradores              | 
 | HU001                      | Revisar los borradores de los boletines     | 
