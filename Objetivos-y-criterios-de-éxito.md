@@ -1,4 +1,5 @@
-# Objetivos:
+# 1. Actualización de Integrantes
+Se mantiene la estructura del equipo con los siguientes integrantes:
 
 
 - Mejorar la eficiencia operativa: El objetivo es crear un sistema que optimice los procesos de vigilancia y análisis de información en el contexto de la agricultura, brindando a los usuarios información clave de manera oportuna.​
