@@ -15,5 +15,5 @@ Los elementos trabajados son los siguientes:
 
 Los elementos trabajados son los siguientes:
 
-* [Objetivos y criterios de éxito](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)
+* [Actualizacion de Integrantes](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)
 
