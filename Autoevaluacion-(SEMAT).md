@@ -3,6 +3,7 @@
 ### Alpha 1: Stakeholders
 
 <div align="center">
+
 | **Fase/Etapa** | **Estado Actual**           | 
 |----------------------------|-----------------|
 | Recognized                 | Superado        | 
@@ -11,4 +12,5 @@
 | In Agreement               | No abarcado     | 
 | Satisfied for Deployment   | No abarcado     | 
 | Satisfied in Use           | No abarcado     |
+
 </div> 
