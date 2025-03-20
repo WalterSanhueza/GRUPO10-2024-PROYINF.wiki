@@ -4,8 +4,6 @@
 
 <div align="center">
 
-### Alpha 1: Stakeholders
-
 | **Fase/Etapa** | **Estado Actual**           | 
 |----------------------------|-----------------|
 | Recognized                 | Superado        | 
