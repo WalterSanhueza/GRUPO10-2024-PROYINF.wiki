@@ -1,4 +1,4 @@
-# Actualización de Integrantes
+
 Se mantiene la estructura del equipo con los siguientes integrantes:
 
 
