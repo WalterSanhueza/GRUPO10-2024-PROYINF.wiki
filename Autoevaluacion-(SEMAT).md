@@ -4,126 +4,128 @@
 
 <div align="center">
 
-| **Fase/Etapa** | **Estado Actual**           | 
-|----------------------------|-----------------|
-| Recognized                 | Superado        | 
-| Represented                | Superado        | 
-| Involved                   | En progreso     | 
-| In Agreement               | No abarcado     | 
-| Satisfied for Deployment   | No abarcado     | 
-| Satisfied in Use           | No abarcado     |
+| **Fase/Etapa**              | **Estado Actual**  | 
+|-----------------------------|------------------|
+| Recognized                  | Superado        | 
+| Represented                 | Superado        | 
+| Involved                    | En progreso     | 
+| In Agreement                | No abarcado     | 
+| Satisfied for Deployment    | No abarcado     | 
+| Satisfied in Use            | No abarcado     | 
 
-</div> 
+</div>  
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-
+---
 
 ### Alpha 2: Oportunidad
 
 <div align="center">
 
-| **Fase/Etapa** | **Estado Actual**           | 
-|----------------------------|-----------------|
-| Recognized                 | Superado        | 
-| Represented                | Superado        | 
-| Involved                   | En progreso     | 
-| In Agreement               | No abarcado     | 
-| Satisfied for Deployment   | No abarcado     | 
-| Satisfied in Use           | No abarcado     |
+| **Fase/Etapa**            | **Estado Actual**  | 
+|---------------------------|------------------|
+| Identified               | Superado        | 
+| Solution Needed          | Superado        | 
+| Value Established        | En progreso     | 
+| Viable                   | No abarcado     | 
+| Addressed                | No abarcado     | 
+| Benefit Accrued          | No abarcado     | 
 
-</div> 
+</div>  
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+---
 
-### Alpha 3: Requisito
+### Alpha 3: Requisitos
 
 <div align="center">
 
-| **Fase/Etapa** | **Estado Actual**           | 
-|----------------------------|-----------------|
-| Recognized                 | Superado        | 
-| Represented                | Superado        | 
-| Involved                   | En progreso     | 
-| In Agreement               | No abarcado     | 
-| Satisfied for Deployment   | No abarcado     | 
-| Satisfied in Use           | No abarcado     |
+| **Fase/Etapa**      | **Estado Actual**  | 
+|---------------------|------------------|
+| Conceived          | Superado        | 
+| Bounded           | Superado        | 
+| Coherent          | En progreso     | 
+| Acceptable        | No abarcado     | 
+| Addressed         | No abarcado     | 
+| Fulfilled         | No abarcado     | 
 
-</div> 
+</div>  
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-
+---
 
 ### Alpha 4: Sistema de Software
 
 <div align="center">
 
-| **Fase/Etapa** | **Estado Actual**           | 
-|----------------------------|-----------------|
-| Recognized                 | Superado        | 
-| Represented                | Superado        | 
-| Involved                   | En progreso     | 
-| In Agreement               | No abarcado     | 
-| Satisfied for Deployment   | No abarcado     | 
-| Satisfied in Use           | No abarcado     |
+| **Fase/Etapa**          | **Estado Actual**  | 
+|-------------------------|------------------|
+| Architecture Selected  | Superado        | 
+| Demonstrable           | Superado        | 
+| Usable                 | En progreso     | 
+| Ready                  | No abarcado     | 
+| Operational            | No abarcado     | 
+| Retired                | No abarcado     | 
 
-</div> 
+</div>  
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-
+---
 
 ### Alpha 5: Trabajo
 
 <div align="center">
 
-| **Fase/Etapa** | **Estado Actual**           | 
-|----------------------------|-----------------|
-| Recognized                 | Superado        | 
-| Represented                | Superado        | 
-| Involved                   | En progreso     | 
-| In Agreement               | No abarcado     | 
-| Satisfied for Deployment   | No abarcado     | 
-| Satisfied in Use           | No abarcado     |
+| **Fase/Etapa**      | **Estado Actual**  | 
+|---------------------|------------------|
+| Initiated          | Superado        | 
+| Prepared          | Superado        | 
+| Started           | En progreso     | 
+| Under Control     | No abarcado     | 
+| Concluded         | No abarcado     | 
+| Closed            | No abarcado     | 
 
-</div> 
+</div>  
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-
+---
 
 ### Alpha 6: Forma de Trabajo
 
 <div align="center">
 
-| **Fase/Etapa** | **Estado Actual**           | 
-|----------------------------|-----------------|
-| Recognized                 | Superado        | 
-| Represented                | Superado        | 
-| Involved                   | En progreso     | 
-| In Agreement               | No abarcado     | 
-| Satisfied for Deployment   | No abarcado     | 
-| Satisfied in Use           | No abarcado     |
+| **Fase/Etapa**            | **Estado Actual**  | 
+|---------------------------|------------------|
+| Principles Established   | Superado        | 
+| Foundation Established   | Superado        | 
+| In Use                   | En progreso     | 
+| In Place                 | No abarcado     | 
+| Working Well             | No abarcado     | 
+| Retired                  | No abarcado     | 
 
-</div> 
+</div>  
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-
-
+---
 
 ### Alpha 7: Equipo
 
 <div align="center">
 
-| **Fase/Etapa** | **Estado Actual**           | 
-|----------------------------|-----------------|
-| Recognized                 | Superado        | 
-| Represented                | Superado        | 
-| Involved                   | En progreso     | 
-| In Agreement               | No abarcado     | 
-| Satisfied for Deployment   | No abarcado     | 
-| Satisfied in Use           | No abarcado     |
+| **Fase/Etapa**    | **Estado Actual**  | 
+|-------------------|------------------|
+| Seeded          | Superado        | 
+| Formed          | Superado        | 
+| Collaborating   | En progreso     | 
+| Performing      | No abarcado     | 
+| Adjourned       | No abarcado     | 
 
-</div> 
+</div>  
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+---
 
+# **Alphas prioritarios y medidas a tomar**
 
-# Alphas prioritarios y medidas a tomar:
+1. **Stakeholders** – Se debe alcanzar el estado "In Agreement" para asegurar el alineamiento del equipo.  
+2. **Oportunidad** – Avanzar en "Value Established" para definir el impacto del proyecto.  
+3. **Requisitos** – Trabajar en "Coherent" y "Acceptable" para definir mejor el alcance.  
+4. **Sistema de Software** – Completar "Usable" para iniciar pruebas tempranas.  
+5. **Trabajo** – Asegurar que el trabajo esté "Under Control" para mejorar la gestión.  
+6. **Forma de Trabajo** – Consolidar "In Use" para que el equipo adopte las prácticas establecidas.  
+7. **Equipo** – Mejorar la colaboración para avanzar hacia "Performing".  
+
+---
