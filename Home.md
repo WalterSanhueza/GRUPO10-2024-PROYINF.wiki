@@ -1,4 +1,4 @@
-# Wiki Grupo 04
+# Wiki Grupo 4
 
 Los elementos trabajados son los siguientes:
 
