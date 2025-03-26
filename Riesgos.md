@@ -1,14 +1,14 @@
 Se encontraron los siguientes riesgos:
-1.-Problemas de despliegue en producción:
-2.-Filtración de datos (usuarios, boletines, etc.): 
-3.-Explotación de vulnerabilidades por parte de terceros: 
-4.-Baja productvidad:
-5.-Poca familiaridad con las herramientas:
-6.-Sistema no agradable para los usuarios:
-7.-Cambio de requisitos:
-8.-Falta de recursos:
-9.-Conflictos con el cliente:
-10.-Expectativas poco realistas:
+- 1.-Problemas de despliegue en producción:
+- 2.-Filtración de datos (usuarios, boletines, etc.): 
+- 3.-Explotación de vulnerabilidades por parte de terceros: 
+- 4.-Baja productvidad:
+- 5.-Poca familiaridad con las herramientas:
+- 6.-Sistema no agradable para los usuarios:
+- 7.-Cambio de requisitos:
+- 8.-Falta de recursos:
+- 9.-Conflictos con el cliente:
+- 10.-Expectativas poco realistas:
 
 En la siguiente tabla se muestra el riesgo y su respectivo, impacto, probabilidad de ocurrencia, medida de mitigación, estado del riesgo y exposición.
 
