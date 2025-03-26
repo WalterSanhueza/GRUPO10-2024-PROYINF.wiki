@@ -123,8 +123,8 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 |-------------------|------------------|
 | Seeded          | Superado        | 
 | Formed          | Superado        | 
-| Collaborating   | En progreso     | 
-| Performing      | No abarcado     | 
+| Collaborating   | Superado     | 
+| Performing      | En progreso     | 
 | Adjourned       | No abarcado     | 
 
 </div>  
