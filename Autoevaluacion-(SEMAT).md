@@ -8,10 +8,10 @@
 |-----------------------------|------------------|
 | Recognized                  | Superado        | 
 | Represented                 | Superado        | 
-| Involved                    | En progreso     | 
-| In Agreement                | No abarcado     | 
-| Satisfied for Deployment    | No abarcado     | 
-| Satisfied in Use            | No abarcado     | 
+| Involved                    | Estancado    | 
+| In Agreement                | Incompleto    | 
+| Satisfied for Deployment    | Incompleto    | 
+| Satisfied in Use            | Incompleto    | 
 
 </div>  
 
