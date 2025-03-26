@@ -10,7 +10,7 @@ Se encontraron los siguientes riesgos:
 - 9.-Conflictos con el cliente:
 - 10.-Expectativas poco realistas:
 
-En la siguiente tabla se muestra el riesgo y su respectivo, impacto, probabilidad de ocurrencia, medida de mitigación, estado del riesgo y exposición.
+En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio, alta), probabilidad de ocurrencia (bajo, medio, alta), medida de mitigación, estado del riesgo y exposición.
 
 | **Riesgo**         | **Impacto**     | **Probabilidad de Ocurrencia** | **Medida de Mitigación**     | **Estado del Riesgo** | **Exposición** |
 |---------------------|----------------|--------------------------------|------------------------------|------------------------|----------------|
