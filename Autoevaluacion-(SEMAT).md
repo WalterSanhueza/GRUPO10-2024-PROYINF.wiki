@@ -129,7 +129,7 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 </div>  
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Se logro formar e identificar a cada miembro  del  equipo a cargo del proyecto,  junto  a  las responsabilidades de cada uno estableciendo un modelo de trabajo colaborativo, limitando el tamaño del equipo a 4,  con estos  parámetros iniciales se identificaron  las herramientas a ocupar y  se alinearon  las responsabilidades  del grupo con el proyecto para generar los primeros avances de lo requerido, discutiendo activamente cada punto a analizar a través de reuniones periódicas, compartiendo distintos puntos de vista y trabajando como una unidad de desarrollo, la mayoría del tiempo en base a la realización de tareas en equipo o delegando tareas específicas a cada uno, cumpliendo los objetivos  iniciales del cliente y adaptándose a los diferentes cambios que se hicieron logrando trabajar con autonomía por cada parte involucrada. Faltaría la ultima etapa o fase del Alpha  debido a que el proyecto todavía no esta terminado al 100 porciento , ya que aun no se entrega el software y falta la retroalimentación del cliente para saber si se necesitan realizar cambios al mismo.
 
 
 ---
