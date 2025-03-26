@@ -15,7 +15,6 @@ Los elementos trabajados son los siguientes:
 Los elementos trabajados son los siguientes:
 
 * [Actualizacion de Integrantes](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Actualizacion-de-Integrantes)
-* [Identificacion del Proyecto](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Identificacion-del-Proyecto)
 * [Autoevaluacion (SEMAT)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Autoevaluacion-(SEMAT))
 * [Riesgos](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
 
