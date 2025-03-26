@@ -1,8 +1,8 @@
-Se encontraron los siguientes riesgos:
+Aquí se muestra la descripción de los riesgos detectados:
 - **1.-Problemas de despliegue en producción**:
 - **2.-Filtración de datos (usuarios, boletines, etc.)**: 
 - 3.-Explotación de vulnerabilidades por parte de terceros: 
-- 4.-Baja productvidad:
+- 4.-Baja productividad:
 - 5.-Poca familiaridad con las herramientas:
 - 6.-Sistema no agradable para los usuarios:
 - 7.-Cambio de requisitos:
