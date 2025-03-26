@@ -15,7 +15,8 @@
 
 </div>  
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Se pudo identificar correctamente a los interesados en el proyecto, en base a los diagramas realizados(actores relevantes y los diagramas de contexto), destacando los tipos de usuarios que ocuparan el software, además se le pregunto al cliente inicialmente sobre las necesidades requeridas y estableciendo comunicación mutua a través de un foro, superando los primeros estados de este Alpha, por otro lado el estado "Involved" se encuentra estancado, ya que a pesar de tener una buena comunicación con el cliente inicialmente y identificar lo que quería, este dejo de participar por el medio expuesto, por lo que no hubo mas retroalimentación real ni participación directa.
+
 
 ---
 
