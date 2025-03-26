@@ -1,6 +1,6 @@
 Se encontraron los siguientes riesgos:
-- 1.-Problemas de despliegue en producción:
-- 2.-Filtración de datos (usuarios, boletines, etc.): 
+- **1.-Problemas de despliegue en producción**:
+- **2.-Filtración de datos (usuarios, boletines, etc.)**: 
 - 3.-Explotación de vulnerabilidades por parte de terceros: 
 - 4.-Baja productvidad:
 - 5.-Poca familiaridad con las herramientas:
