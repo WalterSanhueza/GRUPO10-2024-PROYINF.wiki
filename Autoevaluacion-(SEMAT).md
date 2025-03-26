@@ -28,14 +28,15 @@ Se pudo identificar correctamente a los interesados en el proyecto, en base a lo
 |---------------------------|------------------|
 | Identified               | Superado        | 
 | Solution Needed          | Superado        | 
-| Value Established        | En progreso     | 
-| Viable                   | No abarcado     | 
-| Addressed                | No abarcado     | 
+| Value Established        | Superado        | 
+| Viable                   | Superado        | 
+| Addressed                | En progreso     | 
 | Benefit Accrued          | No abarcado     | 
 
 </div>  
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Pese a que se cortó la comunicación inicial, la visión de lo que se requería y las reglas de la cancha fueron bien marcadas desde el inicio, por lo que el cliente sabía bien lo que quería y los beneficios que este software le entregaría. Durante el desarrollo en el semestre pasado, hemos logrado definir una solución que aborda la necesidad identificada. Hemos realizado pruebas que indican que el sistema puede ser desarrollado y desplegado dentro de las restricciones establecidas, y los riesgos asociados al proyecto han sido identificados y están en espera de ser manejables (Establecer nuevamente una reunión con el cliente para que este también nos de el OK). Esto nos permite decir que el software ha alcanzado un estado Addressed.
+
 
 ---
 
