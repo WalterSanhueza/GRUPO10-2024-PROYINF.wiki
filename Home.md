@@ -1,4 +1,4 @@
-# Wiki Grupo 4
+# INF236 - Análisis y Diseño de Software
 
 Los elementos trabajados son los siguientes:
 
@@ -11,8 +11,7 @@ Los elementos trabajados son los siguientes:
 * [Servicios](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Servicios)
 * [Resultados finales](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Resultados-finales)
 
-# PARTE 2
-
+# INF225 - Ingeniería de Software
 Los elementos trabajados son los siguientes:
 
 * [Actualizacion de Integrantes](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Actualizacion-de-Integrantes)
