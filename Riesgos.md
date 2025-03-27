@@ -1,5 +1,5 @@
 Aquí se muestra la descripción de los riesgos detectados:
-- # Problemas de despliegue en producción: Ocurrencias que puedan desencadenarse al momento de poner en producción la pagina web, como puede ser la caída de la pagina o funcionamiento no considerados.
+- **Problemas de despliegue en producción:** Ocurrencias que puedan desencadenarse al momento de poner en producción la pagina web, como puede ser la caída de la pagina o funcionamiento no considerados.
 - **Explotación de vulnerabilidades por parte de terceros:** Trata de que terceros encuentren y exploten vulnerabilidades que puedan afectar el funcionamiento de la pagina y una posible filtración de datos sensibles.
 - **Baja productividad:** Ya sea por poca motivación del grupo o del cliente para discutir el proyecto, esta afecta directamente el avance del mismo y la posibilidad de tratar con la demás adversidades.
 - **Poca familiaridad con las herramientas:** Una poca familiaridad puede provocar errores y un lento avance en el desarrollo de codigo.
@@ -22,11 +22,14 @@ En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio
 | Poca comunicación cliente y desarrollador    | Alta       | Alta                           | Concretar más reuniones a lo largo del desarrollo del proyecto con el cliente para poder concretar la finalización de los objetivos del proyecto      | Activo no mitigado         | Alta       |
 
 El orden de priorización en base a su exposición es el siguiente:
-1.-
-2.-
-3.-
-4.-
-5.-
-6.-
-7.-
-8.-
+(Alta)
+1.-Problemas de despliegue en producción
+2.-Explotación de vulnerabilidades por parte de terceros
+3.-Poca familiaridad con las herramientas
+4.-Cambio de requisitos por parte del cliente
+5.-Poca comunicación cliente y desarrollador
+(Medio)
+6.-Sistema no optimizado para la experiencia del usuario.
+7.-Baja productividad
+(Bajo)
+8.-Falta de recursos
