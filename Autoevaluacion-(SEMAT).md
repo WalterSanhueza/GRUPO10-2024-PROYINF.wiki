@@ -145,6 +145,10 @@ Se logro formar e identificar a cada miembro  del  equipo a cargo del proyecto, 
 
 * Para mitigar este riesgo y asegurar el éxito del proyecto, es fundamental alcanzar la fase "In Agreement", donde el cliente esté de acuerdo respecto a los objetivos y alcances del software construido. Esto permitirá validar el trabajo realizado, reducir la posibilidad de cambios imprevistos y garantizar que el equipo pueda avanzar con confianza hacia las siguientes fases.
 
+2. **Sistema de software**: Consideramos el sistema de software como el segundo alpha prioritario debido a que representa un punto clave en el ciclo de desarrollo, en el cual se han implementado las funcionalidades principales y se ha demostrado que el sistema cumple con los requisitos fundamentales. Su validación por parte de los stakeholders, junto con la resolución de problemas técnicos y la preparación para las pruebas finales, lo convierte en un elemento esencial para garantizar que el sistema esté listo para ser desplegado en un entorno real de producción. Sin una fase alpha sólida y funcional, no sería posible avanzar con seguridad hacia la fase "Ready".
 
+* Sin una comunicación constante con los stakeholders, es muy probable que no se logre una comprensión precisa de los requisitos, los cambios en las expectativas o las nuevas demandas, lo cual evidentemente no es lo recomendable.
+
+* Por lo tanto, como medida, se propone realizar sesiones de validación y demostraciones continuas con los stakeholders para confirmar que las funcionalidades principales están implementadas correctamente.
 
 ---
