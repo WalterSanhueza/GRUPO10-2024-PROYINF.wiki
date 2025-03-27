@@ -24,8 +24,7 @@ La falta de recursos complica la continuidad del proyecto, pues puede provocar e
 
 Esto dificulta entender plenamente las necesidades del trabajo lo cual afecta directamente en los objetivos del proyecto y si este va bien encaminado.
 ---
-***
-___
+
 En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio, alta), probabilidad de ocurrencia (bajo, medio, alta), medida de mitigación, estado del riesgo y exposición (Impacto x Probabilidad de ocurrencia).
 
 | **Riesgo**         | **Impacto**     | **Probabilidad de Ocurrencia** | **Medida de Mitigación**     | **Estado del Riesgo** | **Exposición** |
