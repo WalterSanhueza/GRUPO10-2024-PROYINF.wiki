@@ -14,7 +14,7 @@ Los elementos trabajados son los siguientes:
 # INF225 - Ingeniería de Software
 Los elementos trabajados son los siguientes:
 
-* [Actualizacion de Integrantes](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Actualizacion-de-Integrantes)
+* [Actualización de Integrantes e identificación del proyecto](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Actualizacion-de-Integrantes)
 * [Autoevaluacion (SEMAT)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Autoevaluacion-(SEMAT))
 * [Riesgos](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
 
