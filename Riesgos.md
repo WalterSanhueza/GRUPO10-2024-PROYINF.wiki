@@ -49,7 +49,7 @@ Exposición Alta:
 
 Exposición media:
 
-6. Sistema no optimizado para la experiencia del usuario.
+6. Sistema no optimizado para la experiencia del usuario
 7. Baja productividad
 
 Exposición baja:
