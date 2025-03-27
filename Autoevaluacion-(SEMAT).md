@@ -114,7 +114,7 @@ Sin embargo, el principal riesgo que enfrentamos es la ausencia del cliente en e
 
 </div>  
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+En un  inicio se establecieron los principios claves que guiaran la forma en la que se trabajara durante la duración del proyecto, construyendo una base sólida para la colaboración del equipo designado, donde se definieron los roles, responsabilidades, procesos  y herramientas, a todo esto se añadieron las recomendaciones del cliente para lograr un avance optimo,  utilizando continuamente y activamente la forma de trabajo designada ,  resolviendo  con  eficiencia  cualquier problema que  surgiera a  medida  que se avanzaba  en   las diferentes etapas del proyecto, cumpliendo  óptimamente con las fechas para los avances  acordados y recibiendo un buen feedback de estas instancias.
 
 ---
 
