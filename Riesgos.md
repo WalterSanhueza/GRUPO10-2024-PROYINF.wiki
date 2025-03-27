@@ -1,9 +1,9 @@
 Aquí se muestra la descripción de los riesgos detectados:
-- **1.-Problemas de despliegue en producción:**
-- **2.-Explotación de vulnerabilidades por parte de terceros:**
-- **3.-Baja productividad:**
-- **4.-Poca familiaridad con las herramientas:**
-- **5.-Sistema no agradable para los usuarios:**
+- **1.-Problemas de despliegue en producción:** 
+- **2.-Explotación de vulnerabilidades por parte de terceros:** Trata de que terceros encuentren y exploten vulnerabilidades que puedan afectar el funcionamiento de la pagina y una posible filtración de datos sensibles.
+- **3.-Baja productividad:** 
+- **4.-Poca familiaridad con las herramientas:** 
+- **5.-Sistema no agradable para los usuarios:** Que los
 - **6.-Cambio de requisitos por parte del cliente:**
 - **7.-Falta de recursos:**
 - **8.-Poca comunicación cliente y desarrollador:**
