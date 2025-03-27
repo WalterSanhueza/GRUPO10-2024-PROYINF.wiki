@@ -146,11 +146,5 @@ Se logro formar e identificar a cada miembro  del  equipo a cargo del proyecto, 
 * Para mitigar este riesgo y asegurar el éxito del proyecto, es fundamental alcanzar la fase "In Agreement", donde el cliente esté de acuerdo respecto a los objetivos y alcances del software construido. Esto permitirá validar el trabajo realizado, reducir la posibilidad de cambios imprevistos y garantizar que el equipo pueda avanzar con confianza hacia las siguientes fases.
 
 
-2. **Oportunidad** – Avanzar en "Value Established" para definir el impacto del proyecto.  
-3. **Requisitos** – Trabajar en "Coherent" y "Acceptable" para definir mejor el alcance.  
-4. **Sistema de Software** – Completar "Usable" para iniciar pruebas tempranas.  
-5. **Trabajo** – Asegurar que el trabajo esté "Under Control" para mejorar la gestión.  
-6. **Forma de Trabajo** – Consolidar "In Use" para que el equipo adopte las prácticas establecidas.  
-7. **Equipo** – Mejorar la colaboración para avanzar hacia "Performing".  
 
 ---
