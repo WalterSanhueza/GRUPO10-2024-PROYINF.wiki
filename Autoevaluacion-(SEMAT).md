@@ -84,16 +84,18 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 | **Fase/Etapa**      | **Estado Actual**  | 
 |---------------------|------------------|
-| Initiated          | Superado        | 
+| Initiated         | Superado        | 
 | Prepared          | Superado        | 
-| Started           | En progreso     | 
-| Under Control     | No abarcado     | 
+| Started           | Superado        | 
+| Under Control     | En progreso     | 
 | Concluded         | No abarcado     | 
 | Closed            | No abarcado     | 
 
 </div>  
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Hemos alcanzado la etapa de "Under Control", ya que el desarrollo ha avanzado de manera estable, cumpliendo con los plazos y los requerimientos establecidos de las entregas del semestre pasado. Además, hemos mantenido un seguimiento constante de las pautas, avances e historias de usuario, asegurando que el proyecto se mantenga en curso.
+
+Sin embargo, el principal riesgo que enfrentamos es la ausencia del cliente en el proceso de validación, lo que nos impide tener certeza de que el producto final cumplirá con sus expectativas. Esto deja abierta la posibilidad de que, se requieran ajustes mayores, afectando la estabilidad del proyecto en su fase final. A pesar de ello, todos los demás criterios de esta etapa han sido cumplidos, por lo que consideramos que estamos en "Under Control".
 
 ---
 
