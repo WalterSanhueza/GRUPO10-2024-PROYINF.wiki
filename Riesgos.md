@@ -14,13 +14,10 @@ En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio
 |---------------------|----------------|--------------------------------|------------------------------|------------------------|----------------|
 | Problemas de despliegue en producción | Alto           | Media                          | Implementar redundancia      | Activo                 | Alta           |
 | Explotación de vulnerabilidades por parte de terceros   | Crítico        | Alta                           | Refuerzo de seguridad        | En evaluación          | Muy alta       |
-
 | Baja productividad       | Crítico        | Alta                           | Refuerzo de seguridad        | En evaluación          | Muy alta       |
 | Poca familiaridad con las herramientas    | Crítico        | Alta                           | Refuerzo de seguridad        | En evaluación          | Muy alta       |
-
 | Sistema no agradable para los usuarios     | Crítico        | Alta                           | Refuerzo de seguridad        | En evaluación          | Muy alta       |
 | Cambio de requisitos por parte del cliente  | Crítico        | Alta                           | Refuerzo de seguridad        | En evaluación          | Muy alta       |
-
 | Falta de recursos      | Crítico        | Alta                           | Refuerzo de seguridad        | En evaluación          | Muy alta       |
 | Poca comunicación cliente y desarrollador    | Crítico        | Alta                           | Refuerzo de seguridad        | En evaluación          | Muy alta       |
 
