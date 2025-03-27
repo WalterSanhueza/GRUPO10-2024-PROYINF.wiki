@@ -22,14 +22,17 @@ En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio
 | Poca comunicación cliente y desarrollador    | Alta       | Alta                           | Concretar más reuniones a lo largo del desarrollo del proyecto con el cliente para poder concretar la finalización de los objetivos del proyecto      | Activo no mitigado         | Alta       |
 
 El orden de priorización en base a su exposición es el siguiente:
-(Alta)
+
+Exposición Alta:
 1. Problemas de despliegue en producción
 2. Explotación de vulnerabilidades por parte de terceros
 3. Poca familiaridad con las herramientas
 4. Cambio de requisitos por parte del cliente
 5. Poca comunicación cliente y desarrollador
-(Medio)
+
+Exposición media:
 6. Sistema no optimizado para la experiencia del usuario.
 7. Baja productividad
-(Bajo)
+
+Exposición baja:
 8. Falta de recursos
