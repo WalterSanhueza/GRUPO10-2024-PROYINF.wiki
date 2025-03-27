@@ -74,7 +74,7 @@ Se han identificado las necesidades que el sistema debe satisfacer, junto con un
 
 </div>  
 
-Se han identificado los aspectos técnicos relevantes del sistema y se ha avanzado en el desarrollo de modelos técnicos clave, como el Diagrama de Contexto, el Modelo de Dominio y el Diagrama de Secuencia, que describen la estructura y el flujo de interacciones del sistema. Además, se cuenta con un prototipo funcional que valida las decisiones arquitectónicas adoptadas hasta el momento, y se han realizado pruebas iniciales para verificar que las funcionalidades implementadas funcionan correctamente. En este sentido, el sistema se encuentra en la fase 'Usable', ya que es suficientemente funcional para ser utilizado por los usuarios, aunque aún faltan detalles y ajustes para estar completamente implementado a gran escala
+Se han identificado los aspectos técnicos relevantes del sistema y se ha avanzado en el desarrollo de modelos técnicos clave, como el Diagrama de Contexto, el Modelo de Dominio y el Diagrama de Secuencia, que describen la estructura y el flujo de interacciones del sistema. Además, se cuenta con un prototipo funcional que valida las decisiones arquitectónicas adoptadas hasta el momento, y se han realizado pruebas iniciales para verificar que las funcionalidades implementadas funcionan correctamente. En este sentido, el sistema se encuentra en la fase 'Usable', ya que es suficientemente funcional para ser utilizado por los usuarios, aunque aún faltan detalles y ajustes para estar completamente implementado a gran escala.
 
 ---
 
