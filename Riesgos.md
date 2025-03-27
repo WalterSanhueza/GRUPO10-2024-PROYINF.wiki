@@ -47,9 +47,9 @@ El orden de priorización en base a su exposición es el siguiente:
 4. Cambio de requisitos por parte del cliente
 5. Poca comunicación cliente y desarrollador
 
-***Exposición media:***
+***Exposición media:***<br>
 6. Sistema no optimizado para la experiencia del usuario
 7. Baja productividad
 
-***Exposición baja:***
+***Exposición baja:***<br>
 8. Falta de recursos
