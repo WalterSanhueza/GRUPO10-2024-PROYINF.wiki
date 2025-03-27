@@ -48,9 +48,8 @@ El orden de priorización en base a su exposición es el siguiente:
 - 5. Poca comunicación cliente y desarrollador
 
 ***Exposición media:***<br>
-> 6. Sistema no optimizado para la experiencia del usuario<br>
-> 7. Baja productividad
+- 6. Sistema no optimizado para la experiencia del usuario<br>
+- 7. Baja productividad
 
 ***Exposición baja:***<br>
-> 8. Falta de recursos
-<div style="margin-left: 30px;">Texto con sangría utilizando HTML</div>
+- 8. Falta de recursos
