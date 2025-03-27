@@ -31,8 +31,10 @@ Exposición Alta:
 5. Poca comunicación cliente y desarrollador
 
 Exposición media:
+
 6. Sistema no optimizado para la experiencia del usuario.
 7. Baja productividad
 
 Exposición baja:
+
 8. Falta de recursos
