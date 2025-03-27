@@ -4,7 +4,7 @@ Aquí se muestra la descripción de los riesgos detectados:
 - **3.-Baja productividad:**
 - **4.-Poca familiaridad con las herramientas:**
 - **5.-Sistema no agradable para los usuarios:**
-- **6.-Cambio de requisitos:**
+- **6.-Cambio de requisitos por parte del cliente:**
 - **7.-Falta de recursos:**
 - **8.-Poca comunicación cliente y desarrollador:**
 
