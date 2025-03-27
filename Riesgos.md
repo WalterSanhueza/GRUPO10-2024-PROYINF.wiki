@@ -41,14 +41,13 @@ En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio
 El orden de priorización en base a su exposición es el siguiente:
 
 ***Exposición Alta:***
-
+- 1. Poca comunicación cliente y desarrollador
 
 ***Exposición media alta:***<br>
-- 1. Problemas de despliegue en producción
-- 2. Explotación de vulnerabilidades por parte de terceros
-- 3. Baja productividad
-- 4. Cambio de requisitos por parte del cliente
-- 5. Poca comunicación cliente y desarrollador
+- 2. Problemas de despliegue en producción
+- 3. Explotación de vulnerabilidades por parte de terceros
+- 4. Baja productividad
+- 5. Cambio de requisitos por parte del cliente
 
 ***Exposición media:***<br>
 - 6. Sistema no optimizado para la experiencia del usuario.
