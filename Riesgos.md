@@ -23,13 +23,13 @@ En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio
 
 El orden de priorización en base a su exposición es el siguiente:
 (Alta)
-1.-Problemas de despliegue en producción
-2.-Explotación de vulnerabilidades por parte de terceros
-3.-Poca familiaridad con las herramientas
-4.-Cambio de requisitos por parte del cliente
-5.-Poca comunicación cliente y desarrollador
+1. Problemas de despliegue en producción
+2. Explotación de vulnerabilidades por parte de terceros
+3. Poca familiaridad con las herramientas
+4. Cambio de requisitos por parte del cliente
+5. Poca comunicación cliente y desarrollador
 (Medio)
-6.-Sistema no optimizado para la experiencia del usuario.
-7.-Baja productividad
+6. Sistema no optimizado para la experiencia del usuario.
+7. Baja productividad
 (Bajo)
-8.-Falta de recursos
+8. Falta de recursos
