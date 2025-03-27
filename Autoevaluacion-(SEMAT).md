@@ -139,11 +139,11 @@ Se logro formar e identificar a cada miembro  del  equipo a cargo del proyecto, 
 
 # **Alphas prioritarios y medidas a tomar**
 
-1. **Stakeholders** – Actualmente, consideramos al cliente como nuestro alpha más crítico debido a su falta de participación en el proyecto. A pesar de su ausencia, hemos avanzado siguiendo las pautas de trabajo establecidas, asegurándonos de cumplir con los requisitos definidos del inicio. Sin embargo, esta falta de comunicación nos ha dejado estancados en la fase "Involved", ya que no hemos recibido ningún tipo de retroalimentación real que valide nuestros avances.
+1. **Stakeholders** \ Actualmente, consideramos al cliente como nuestro alpha más crítico debido a su falta de participación en el proyecto. A pesar de su ausencia, hemos avanzado siguiendo las pautas de trabajo establecidas, asegurándonos de cumplir con los requisitos definidos del inicio. Sin embargo, esta falta de comunicación nos ha dejado estancados en la fase "Involved", ya que no hemos recibido ningún tipo de retroalimentación real que valide nuestros avances.
 
-Esta situación representa un riesgo significativo, ya que sin la confirmación del cliente, no podemos garantizar que el software realmente cumplirá con sus expectativas. Como consecuencia está afectando el progreso en otras áreas y generando retrasos en el avance de los demás alphas.
+\ Esta situación representa un riesgo significativo, ya que sin la confirmación del cliente, no podemos garantizar que el software realmente cumplirá con sus expectativas. Como consecuencia está afectando el progreso en otras áreas y generando retrasos en el avance de los demás alphas.
 
-Para mitigar este riesgo y asegurar el éxito del proyecto, es fundamental alcanzar la fase "In Agreement", donde el cliente esté de acuerdo respecto a los objetivos y alcances del software construido. Esto permitirá validar el trabajo realizado, reducir la posibilidad de cambios imprevistos y garantizar que el equipo pueda avanzar con confianza hacia las siguientes fases.
+\ Para mitigar este riesgo y asegurar el éxito del proyecto, es fundamental alcanzar la fase "In Agreement", donde el cliente esté de acuerdo respecto a los objetivos y alcances del software construido. Esto permitirá validar el trabajo realizado, reducir la posibilidad de cambios imprevistos y garantizar que el equipo pueda avanzar con confianza hacia las siguientes fases.
 
 
 2. **Oportunidad** – Avanzar en "Value Established" para definir el impacto del proyecto.  
