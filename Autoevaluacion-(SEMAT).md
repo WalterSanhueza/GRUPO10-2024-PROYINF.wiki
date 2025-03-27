@@ -56,6 +56,7 @@ Pese a que se cortó la comunicación inicial, la visión de lo que se requería
 </div>  
 
 Se han identificado las necesidades que el sistema debe satisfacer, junto con una idea clara de sus funcionalidades. Asimismo, se ha definido el propósito general del sistema (solicitud de boletines), así como los límites establecidos en relación con su alcance, los principales actores y su interacción con el sistema (historias de usuario y diagramas de contexto). Por otro lado, el estado 'Coherente' se encuentra en progreso, ya que los requisitos aún no han alcanzado un nivel óptimo de consistencia, claridad o validación.
+
 ---
 
 ### Alpha 4: Sistema de Software
