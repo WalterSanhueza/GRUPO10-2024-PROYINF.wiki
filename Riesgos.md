@@ -8,7 +8,7 @@ Trata de que terceros encuentren y exploten vulnerabilidades que puedan afectar 
 - ***Baja productividad:*** 
 
 Ya sea por poca motivación del grupo o del cliente para discutir el proyecto, esta afecta directamente el avance del mismo y la posibilidad de tratar con la demás adversidades.
-- **Poca familiaridad con las herramientas:** 
+- ****Poca familiaridad con las herramientas:****
 
 Una poca familiaridad puede provocar errores y un lento avance en el desarrollo de código.
 - **Sistema no optimizado para la experiencia del usuario.:** 
