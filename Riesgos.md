@@ -1,11 +1,11 @@
 Aquí se muestra la descripción de los riesgos detectados:
-- **Problemas de despliegue en producción:** 
+- *Problemas de despliegue en producción:* 
 
 Ocurrencias que puedan desencadenarse al momento de poner en producción la pagina web, como puede ser la caída de la pagina o funcionamiento no considerados.
 - **Explotación de vulnerabilidades por parte de terceros:** 
 
 Trata de que terceros encuentren y exploten vulnerabilidades que puedan afectar el funcionamiento de la pagina y una posible filtración de datos sensibles.
-- **Baja productividad:** 
+- ***Baja productividad:*** 
 
 Ya sea por poca motivación del grupo o del cliente para discutir el proyecto, esta afecta directamente el avance del mismo y la posibilidad de tratar con la demás adversidades.
 - **Poca familiaridad con las herramientas:** 
