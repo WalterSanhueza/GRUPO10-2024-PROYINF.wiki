@@ -9,8 +9,8 @@ Aquí se muestra la descripción de los riesgos detectados:
 - 8.-Falta de recursos:
 - 9.-Conflictos con el cliente:
 - 10.-Expectativas poco realistas:
-- 11.-Poca comunicación cliente y desarrolador:
-
+- 11.-Poca comunicación cliente y desarrollador:
+- 12.-Desconocimiento sobre el aporte del producto por falta de testeo:
 En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio, alta), probabilidad de ocurrencia (bajo, medio, alta), medida de mitigación, estado del riesgo y exposición.
 
 | **Riesgo**         | **Impacto**     | **Probabilidad de Ocurrencia** | **Medida de Mitigación**     | **Estado del Riesgo** | **Exposición** |
