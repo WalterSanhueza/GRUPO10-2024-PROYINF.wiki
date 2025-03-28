@@ -14,8 +14,6 @@ Una poca familiaridad puede provocar errores y un lento avance en el desarrollo 
 - ***Sistema no optimizado para la experiencia del usuario.:***<br>
 Que el sistema no sea agradable para los usuarios, debido a factores como la tipografía utilizada, colores, pocos modos de visualización, botones, visualización en dispositivos móviles, etc.
 
-- ***Cambio de requisitos por parte del cliente:***<br>
-El cliente podría exigir modificaciones al proyecto que podrían complejizar la tarea.
 
 - ***Poca comunicación cliente y desarrollador:***<br>
 Esto dificulta entender plenamente las necesidades del trabajo lo cual afecta directamente en los objetivos del proyecto y si este va bien encaminado.
@@ -31,7 +29,6 @@ En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio
 | Baja productividad       | Alta        | Medio                       | Desarrollo de objetivos más realistas, cortos y accesibles con el fin de poder generar una mejor percepción sobre el avance del proyecto.     | Activo no mitigado         | Media alta       |
 | Poca familiaridad con las herramientas    | Medio       |       Bajo                  | Mayor investigación en las tecnologías utilizadas y tratar de no agregar otras para no generar una carga excesiva      | En evaluación          | Medio bajo       |
 | Sistema no optimizado para la experiencia del usuario.    | Baja       | Alta                   | Agregar opciones extra a la pagina como puede ser un modo oscuro o para daltónicos, elegir colores que puedan realzar lo importante de mejor manera      | Activa no mitigada          | Media     |
-| Cambio de requisitos por parte del cliente  | Alta   | Media                     | Agendar alguna reunion que nos permita concretizar ciertas características del proyecto, para poder dar por finalizado ciertos objetivos del mismo        | Activo no mitigado       | Media alta       |
 | Poca comunicación cliente y desarrollador    | Alta       | Alta                           | Concretar más reuniones a lo largo del desarrollo del proyecto con el cliente para poder concretar la finalización de los objetivos del proyecto      | Activo no mitigado         | Alta       |
 
 El orden de priorización en base a su exposición es el siguiente:
@@ -43,11 +40,10 @@ El orden de priorización en base a su exposición es el siguiente:
 - 2. Problemas de despliegue en producción
 - 3. Explotación de vulnerabilidades por parte de terceros
 - 4. Baja productividad
-- 5. Cambio de requisitos por parte del cliente
 
 ***Exposición media:***<br>
-- 6. Sistema no optimizado para la experiencia del usuario.
+- 5. Sistema no optimizado para la experiencia del usuario.
 
 ***Exposición media baja:***<br>
-- 8. Poca familiaridad con las herramientas
+- 6. Poca familiaridad con las herramientas
 
