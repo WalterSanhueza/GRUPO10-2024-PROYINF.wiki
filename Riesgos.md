@@ -17,33 +17,31 @@ Que el sistema no sea agradable para los usuarios, debido a factores como la tip
 
 - ***Poca comunicación cliente y desarrollador:***<br>
 Esto dificulta entender plenamente las necesidades del trabajo lo cual afecta directamente en los objetivos del proyecto y si este va bien encaminado.
-
 ---
-
-En la siguiente tabla se muestra el riesgo y su respectivo, impacto (bajo, medio, alta), probabilidad de ocurrencia (bajo, medio, alta), medida de mitigación, estado del riesgo y exposición (Impacto x Probabilidad de ocurrencia).
+En la siguiente tabla se muestra el riesgo y su respectivo impacto (bajo, medio, alto), probabilidad de ocurrencia (baja, media, alta), medida de mitigación, estado del riesgo y exposición (Impacto x Probabilidad de ocurrencia).
 
 | **Riesgo**         | **Impacto**     | **Probabilidad de Ocurrencia** | **Medida de Mitigación**     | **Estado del Riesgo** | **Exposición** |
 |---------------------|----------------|--------------------------------|------------------------------|------------------------|----------------|
-| Problemas de despliegue en producción | Alto           | Media                          | Realizar pruebas controladas para poder detectar fallos y así tratarlos      | Activo                 | Medio Alta           |
-| Explotación de vulnerabilidades por parte de terceros   | Alto     | Medio                          | Investigar y aplicar técnicas de desarrollo seguro de software en las herramientas utilizadas para el proyecto       | En evaluación          | Medio alta       |
-| Baja productividad       | Alta        | Medio                       | Desarrollo de objetivos más realistas, cortos y accesibles con el fin de poder generar una mejor percepción sobre el avance del proyecto.     | Activo no mitigado         | Media alta       |
-| Poca familiaridad con las herramientas    | Medio       |       Bajo                  | Mayor investigación en las tecnologías utilizadas y tratar de no agregar otras para no generar una carga excesiva      | En evaluación          | Medio bajo       |
-| Sistema no optimizado para la experiencia del usuario.    | Baja       | Alta                   | Agregar opciones extra a la pagina como puede ser un modo oscuro o para daltónicos, elegir colores que puedan realzar lo importante de mejor manera      | Activa no mitigada          | Media     |
-| Poca comunicación cliente y desarrollador    | Alta       | Alta                           | Concretar más reuniones a lo largo del desarrollo del proyecto con el cliente para poder concretar la finalización de los objetivos del proyecto      | Activo no mitigado         | Alta       |
+| Problemas de despliegue en producción | Alto           | Media                          | Realizar pruebas controladas para detectar fallos y corregirlos.      | Activo                 | Media-alta           |
+| Explotación de vulnerabilidades por parte de terceros   | Alto     | Media                          | Investigar y aplicar técnicas de desarrollo seguro de software en las herramientas utilizadas para el proyecto.       | En evaluación          | Media-alta       |
+| Baja productividad       | Alta        | Media                       | Establecer objetivos más realistas, cortos y accesibles para generar una mejor percepción del avance del proyecto.     | Activo no mitigado         | Media-alta       |
+| Poca familiaridad con las herramientas    | Media       | Baja                  | Investigar más sobre las tecnologías utilizadas y evitar agregar otras innecesarias para no generar una carga excesiva.      | En evaluación          | Media-baja       |
+| Sistema no optimizado para la experiencia del usuario    | Baja       | Alta                   | Agregar opciones extra a la página, como modo oscuro o configuraciones para daltónicos, y elegir colores que resalten mejor los elementos importantes.      | Activo no mitigado          | Media     |
+| Poca comunicación entre cliente y desarrollador    | Alta       | Alta                           | Programar más reuniones a lo largo del desarrollo del proyecto para asegurar la correcta finalización de los objetivos.      | Activo no mitigado         | Alta       |
 
-El orden de priorización en base a su exposición es el siguiente:
+## Orden de priorización según exposición
 
-***Exposición Alta:***
-- 1. Poca comunicación cliente y desarrollador
+### **Exposición alta:**  
+1. Poca comunicación entre cliente y desarrollador  
 
-***Exposición media alta:***<br>
-- 2. Problemas de despliegue en producción
-- 3. Explotación de vulnerabilidades por parte de terceros
-- 4. Baja productividad
+### **Exposición media-alta:**  
+2. Problemas de despliegue en producción  
+3. Explotación de vulnerabilidades por parte de terceros  
+4. Baja productividad  
 
-***Exposición media:***<br>
-- 5. Sistema no optimizado para la experiencia del usuario.
+### **Exposición media:**  
+5. Sistema no optimizado para la experiencia del usuario  
 
-***Exposición media baja:***<br>
-- 6. Poca familiaridad con las herramientas
+### **Exposición media-baja:**  
+6. Poca familiaridad con las herramientas  
 
