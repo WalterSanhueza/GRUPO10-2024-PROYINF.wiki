@@ -15,7 +15,7 @@
 
 </div>  
 
-Se pudo identificar correctamente a los interesados en el proyecto, en base a los diagramas realizados(actores relevantes y los diagramas de contexto), destacando los tipos de usuarios que ocuparan el software, además se le pregunto al cliente inicialmente sobre las necesidades requeridas y estableciendo comunicación mutua a través de un foro, superando los primeros estados de este Alpha, por otro lado el estado "Involved" se encuentra estancado, ya que a pesar de tener una buena comunicación con el cliente inicialmente y identificar lo que quería, este dejo de participar por el medio expuesto, por lo que no hubo mas retroalimentación real ni participación directa.
+Se pudo identificar correctamente a los interesados en el proyecto, en base a los diagramas realizados (actores relevantes y los diagramas de contexto), destacando los tipos de usuarios que ocuparán el software, además, se le preguntó al cliente inicialmente sobre las necesidades requeridas y estableciendo comunicación mutua a través de un foro, superando los primeros estados de este Alpha, por otro lado, el estado "Involved" se encuentra estancado, ya que a pesar de tener una buena comunicación con el cliente inicialmente y identificar lo que quería, este dejó de participar por el medio expuesto, por lo que no hubo más retroalimentación real ni participación directa.
 
 
 ---
@@ -35,7 +35,7 @@ Se pudo identificar correctamente a los interesados en el proyecto, en base a lo
 
 </div>  
 
-Pese a que se cortó la comunicación inicial, la visión de lo que se requería y las reglas de la cancha fueron bien marcadas desde el inicio, por lo que el cliente sabía bien lo que quería y los beneficios que este software le entregaría. Durante el desarrollo en el semestre pasado, hemos logrado definir una solución que aborda la necesidad identificada. Hemos realizado pruebas que indican que el sistema puede ser desarrollado y desplegado dentro de las restricciones establecidas, y los riesgos asociados al proyecto han sido identificados y están en espera de ser manejables (Establecer nuevamente una reunión con el cliente para que este también nos de el OK). Esto nos permite decir que el software ha alcanzado un estado Addressed.
+Pese a que se cortó la comunicación inicial, la visión de lo que se requería y las reglas de la cancha fueron bien marcadas desde el inicio, por lo que el cliente sabía bien lo que quería y los beneficios que este software le entregaría. Durante el desarrollo en el semestre pasado, hemos logrado definir una solución que aborda la necesidad identificada. Hemos realizado pruebas que indican que el sistema puede ser desarrollado y desplegado dentro de las restricciones establecidas, y los riesgos asociados al proyecto han sido identificados y están en espera de ser manejables (Establecer nuevamente una reunión con el cliente para que este también nos dé el OK). Esto nos permite decir que el software ha alcanzado un estado Addressed.
 
 
 ---
@@ -114,7 +114,7 @@ Sin embargo, el principal riesgo que enfrentamos es la ausencia del cliente en e
 
 </div>  
 
-En un  inicio se establecieron los principios claves que guiaran la forma en la que se trabajara durante la duración del proyecto, construyendo una base sólida para la colaboración del equipo designado, donde se definieron los roles, responsabilidades, procesos  y herramientas, a todo esto se añadieron las recomendaciones del cliente para lograr un avance optimo,  utilizando continuamente y activamente la forma de trabajo designada ,  resolviendo  con  eficiencia  cualquier problema que  surgiera a  medida  que se avanzaba  en   las diferentes etapas del proyecto, cumpliendo  óptimamente con las fechas para los avances  acordados y recibiendo un buen feedback de estas instancias.
+En un inicio, se establecieron los principios claves que guiaran la forma en la que se trabajara durante la duración del proyecto, construyendo una base sólida para la colaboración del equipo designado, donde se definieron los roles, responsabilidades, procesos  y herramientas, a todo esto se añadieron las recomendaciones del cliente para lograr un avance optimo, utilizando continuamente y activamente la forma de trabajo designada, resolviendo con  eficiencia cualquier problema que surgiera a medida que se avanzaba en las diferentes etapas del proyecto, cumpliendo  óptimamente con las fechas para los avances  acordados y recibiendo un buen feedback de estas instancias.
 
 ---
 
@@ -132,14 +132,14 @@ En un  inicio se establecieron los principios claves que guiaran la forma en la 
 
 </div>  
 
-Se logro formar e identificar a cada miembro  del  equipo a cargo del proyecto,  junto  a  las responsabilidades de cada uno estableciendo un modelo de trabajo colaborativo, limitando el tamaño del equipo a 4,  con estos  parámetros iniciales se identificaron  las herramientas a ocupar y  se alinearon  las responsabilidades  del grupo con el proyecto para generar los primeros avances de lo requerido, discutiendo activamente cada punto a analizar a través de reuniones periódicas, compartiendo distintos puntos de vista y trabajando como una unidad de desarrollo, la mayoría del tiempo en base a la realización de tareas en equipo o delegando tareas específicas a cada uno, cumpliendo los objetivos  iniciales del cliente y adaptándose a los diferentes cambios que se hicieron logrando trabajar con autonomía por cada parte involucrada. Faltaría la ultima etapa o fase del Alpha  debido a que el proyecto todavía no esta terminado al 100 porciento , ya que aun no se entrega el software y falta la retroalimentación del cliente para saber si se necesitan realizar cambios al mismo.
+Se logro formar e identificar a cada miembro  del  equipo a cargo del proyecto,  junto  a  las responsabilidades de cada uno estableciendo un modelo de trabajo colaborativo, limitando el tamaño del equipo a 4,  con estos  parámetros iniciales se identificaron  las herramientas a ocupar, y  se alinearon  las responsabilidades  del grupo con el proyecto para generar los primeros avances de lo requerido, discutiendo activamente cada punto a analizar a través de reuniones periódicas, compartiendo distintos puntos de vista y trabajando como una unidad de desarrollo, la mayoría del tiempo en base a la realización de tareas en equipo o delegando tareas específicas a cada uno, cumpliendo los objetivos  iniciales del cliente y adaptándose a los diferentes cambios que se hicieron logrando trabajar con autonomía por cada parte involucrada. Faltaría la ultima etapa o fase del Alpha debido a que el proyecto todavía no esta terminado al 100 porciento, ya que aún no se entrega el software y falta la retroalimentación del cliente para saber si se necesitan realizar cambios al mismo.
 
 
 ---
 
 # **Alphas prioritarios y medidas a tomar**
 
-1. **Stakeholders**: Actualmente, consideramos al cliente como nuestro alpha más crítico debido a su falta de participación en el proyecto. A pesar de su ausencia, hemos avanzado siguiendo las pautas de trabajo establecidas, asegurándonos de cumplir con los requisitos definidos del inicio. Sin embargo, esta falta de comunicación nos ha dejado estancados en la fase "Involved", ya que no hemos recibido ningún tipo de retroalimentación real que valide nuestros avances.
+1. **Stakeholders**: Actualmente, consideramos al cliente como nuestro alpha más crítico debido a su falta de participación en el proyecto. A pesar de su ausencia, hemos avanzado siguiendo las pautas de trabajo establecidas, asegurándonos de cumplir con los requisitos definidos del inicio. Sin embargo, está falta de comunicación nos ha dejado estancados en la fase "Involved", ya que no hemos recibido ningún tipo de retroalimentación real que valide nuestros avances.
 
 * Esta situación representa un riesgo significativo, ya que sin la confirmación del cliente, no podemos garantizar que el software realmente cumplirá con sus expectativas. Como consecuencia está afectando el progreso en otras áreas y generando retrasos en el avance de los demás alphas.
 
