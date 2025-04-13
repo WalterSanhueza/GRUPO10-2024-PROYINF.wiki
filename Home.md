@@ -19,7 +19,7 @@ Los elementos trabajados son los siguientes:
 * [Riesgos](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
 * [Objetivos y criterios de exito(Actualizados)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Objetivos-y-criterios-de-exito(Actualizados))
 * [Actores Relevantes(Actualizados)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Actores-Relevantes(Actualizados))
-* [Diagrama de Contexto(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
+* [Diagrama de Contexto(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Diagrama-de-Contexto(Actualizado))
 * [Modelo de Dominio(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
 * [Proceso descrito por el cliente](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
 
