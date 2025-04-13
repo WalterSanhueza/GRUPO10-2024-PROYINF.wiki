@@ -17,6 +17,6 @@ Los elementos trabajados son los siguientes:
 * [Actualización de Integrantes e identificación del proyecto](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Actualizacion-de-Integrantes)
 * [Autoevaluacion (SEMAT)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Autoevaluacion-(SEMAT))
 * [Riesgos](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
-* [Riesgosaaa](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
+* [Riesgosaaa](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Objetivos-y-criterios-de-exito(Actualizados))
 
 Objetivos y criterios de exito(Actualizados)
