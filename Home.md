@@ -18,5 +18,8 @@ Los elementos trabajados son los siguientes:
 * [Autoevaluacion (SEMAT)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Autoevaluacion-(SEMAT))
 * [Riesgos](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
 * [Objetivos y criterios de exito(Actualizados)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Objetivos-y-criterios-de-exito(Actualizados))
+* [Actores Relevantes(Actualizados)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
+* [Diagrama de Contexto(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
+* [Modelo de Dominio(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Riesgos)
 
 Objetivos y criterios de exito(Actualizados)
