@@ -14,3 +14,26 @@
 - La información presentada en los boletines es verificada, clasificada y resumida automáticamente con al menos un 80% de precisión.
 
 ---
+
+## 📋 Proceso Descrito por el Cliente
+
+1. **Ingreso de información**
+   - El investigador carga datos nuevos desde fuentes externas o documentos propios.
+   - El sistema los analiza, clasifica y genera resúmenes.
+
+2. **Creación de borrador**
+   - El editor selecciona la información relevante y arma un borrador del boletín.
+
+3. **Revisión por la bibliotecóloga**
+   - Revisa contenido, realiza correcciones y aprueba para publicación.
+
+4. **Publicación**
+   - El boletín se publica automáticamente en la web, se genera en formato PDF y se envía por correo.
+
+5. **Distribución**
+   - Se notifica a los suscriptores por correo y se publica en redes sociales.
+
+6. **Historial**
+   - El sistema guarda los boletines publicados para futuras consultas.
+
+---
