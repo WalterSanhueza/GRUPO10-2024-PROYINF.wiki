@@ -13,7 +13,7 @@
 
 ***
 
-##Modificaciones:
+## Modificaciones:
 Se han eliminado, combinado y adaptado algunos de los objetivos para que se relacionen de mejor manera al trabajo hecho y a las nuevos puntos de interés expuestos por el cliente.
 
 Se han modificado los criterios de éxito para que estén más acotadas al trabajo durante el semestre. Se eliminaron las que se consideraron que no son un buen criterio de éxito o que son poco verificables.
