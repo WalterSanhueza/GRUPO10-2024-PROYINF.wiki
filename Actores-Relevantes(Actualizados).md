@@ -11,7 +11,7 @@
 
 * **Administrador:** encargado de subir los boletines a la pagina web.
 
-***
+
 
 ## Modificaciones:
 
