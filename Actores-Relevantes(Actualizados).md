@@ -1,6 +1,6 @@
 ## Actores:
 
-* ​* ​* ​**Usuarios:** definidos como todo aquel que quiera leer los boletines creados por el software.
+* ​**Usuarios:** definidos como todo aquel que quiera leer los boletines creados por el software.
 
 * **Proveedores de Información​:** como una entidad que proporciona los datos de distintas fuentes de información.
 
