@@ -1,4 +1,4 @@
-## Actores:<br>
+## Actores:
 
 
 * **Usuarios:**​ definidos como todo aquel que quiera leer los boletines creados por el software
