@@ -22,5 +22,4 @@ Los elementos trabajados son los siguientes:
 * [Diagrama de Contexto(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Diagrama-de-Contexto(Actualizado))
 * [Modelo de Dominio(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Modelo-de-Dominio(Actualizado))
 * [Proceso descrito por el cliente](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Proceso-descrito-por-el-cliente)
-
-
+* [Pruebas](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Pruebas)
