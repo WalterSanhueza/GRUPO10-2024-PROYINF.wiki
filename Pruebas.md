@@ -10,6 +10,10 @@ Para el desarrollo del hito 3 se hizo uso de un framework en python Unittest.
 
 <br>
 ## H03: Login de usuarios
+
+
+
+
 | Casos de Prueba                   | Entrada (POST data)                         | Salida esperada                                  | Contexto de ejecución                                       |
 |----------------------------------|---------------------------------------------|--------------------------------------------------|-------------------------------------------------------------|
 | Login exitoso                    | `email=u1@mail.com&password=123456`         | Código 200, mensaje: “Bienvenido usuario1” o token | Usuario registrado, contraseña correcta                     |
