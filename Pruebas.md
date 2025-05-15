@@ -9,6 +9,8 @@ Para el desarrollo del hito 3 se hizo uso de un framework en python Unittest.
 | Registro con email ya registrado| `username=usuario2&email=u1@mail.com&password=abcdef` | Código 400, mensaje: “Email ya registrado”  | Ya existe `u1@mail.com` en la base de datos                          |
 
 <br>
+
+
 ## H03: Login de usuarios<br>
 
 
