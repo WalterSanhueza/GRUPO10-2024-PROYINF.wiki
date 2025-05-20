@@ -39,8 +39,8 @@ Para esta HU fue necesario modificar la creación de usuarios, agregando un camp
 
 | Casos de Prueba                     | Entrada (POST data)                              | Salida esperada        | Contexto de ejecución                                                     |
 |------------------------------------|--------------------------------------------------|-------------------------|----------------------------------------------------------------------------|
-| Boletín subido y check activado    | `correo: minis.terio@minAgri.com, envios: 1`     | Emails enviados…        | Usuario existente con el check de recibir boletines activado              |
-| Boletín subido y check desactivado | `correo: minis.terio@minAgri.com, envios: 0`     | (No se envían correos)  | Usuario existente con el check de recibir boletines desactivado           |
+| Boletín subido y check activado    | `correo: minis.terio@minAgri.com, envios: 1`     | Emails enviado        | Usuario existente con el check de recibir boletines activado              |
+| Boletín subido y check desactivado | `correo: minis.terio@minAgri.com, envios: 0`     | No se envían correos  | Usuario existente con el check de recibir boletines desactivado           |
 
 Se adjuntan capturas de las pruebas:<br>
 ![Test envío correos](https://media.discordapp.net/attachments/1279461942821650498/1373876060436824136/image.png?ex=682caa0a&is=682b588a&hm=d3e77768d5f642e79a9b873f50e7a1d9ebbe4a3df3d008d037dda6df37be5253&=&format=webp&quality=lossless&width=557&height=234)
