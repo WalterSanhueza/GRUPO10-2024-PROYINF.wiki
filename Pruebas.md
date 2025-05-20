@@ -13,8 +13,8 @@ A la hora de registrarse los errores más frecuentes van desde el no ingreso en 
 | Registro exitoso                 | `{'correo': 'nuevo0@correo.com', 'nombres': 'Usuario0', 'rut': '11111-0', 'contraseña': 'clave0', 'envios': 1}` | "Usuario creado exitosamente." | Se ingresan datos válidos para el registro en cuestión, creando un nuevo usuario. |
 <br>
 Se adjuntan capturas de las pruebas:<br>
-![GRUPO10-2024-PROYINF](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/tree/main)/[Img](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/tree/main/Img)
-/image.png)  
+![Test registro](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/raw/main/Img/image.png)
+
 <br>
 
 ## HU03: Login de usuarios  
