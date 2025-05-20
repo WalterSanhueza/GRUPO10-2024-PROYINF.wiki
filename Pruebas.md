@@ -23,11 +23,11 @@ A continuación, se presentan los casos evaluados:
 
 ## H03: Login de usuarios
 
-| Casos de Prueba                   | Entrada (POST data)                                                                 | Salida esperada        | Contexto de ejecución                                                                 |
-|----------------------------------|-------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------|
-| Campos vacíos                    | `{'correo': 'ana.gomez@example.com', 'contraseña': ''}`                            | REVISARRRR              | El usuario no completa todos los campos requeridos del formulario de login.            |
-| Credenciales inválidas           | `{'correo': 'inexistente@correo.com', 'contraseña': 'incorrecta'}`                 | REVISARRRR              | Se ingresan datos erróneos que no coinciden con ningún usuario registrado.            |
-| Login exitoso                    | `{'correo': 'walter.sanhueza@fia.cl', 'contraseña': 'contraseña3'}`               | REVISAR                 | Usuario registrado correctamente, se permiten las credenciales y se inicia sesión.     |
+| Casos de Prueba                   | Entrada (POST data)                                                                 | Salida esperada                    | Contexto de ejecución                                                                 |
+|----------------------------------|-------------------------------------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------------|
+| Campos vacíos                    | `{'correo': 'ana.gomez@example.com', 'contraseña': ''}`                            | "Debe llenar todos los campos"     | El usuario no completa todos los campos requeridos del formulario de login.            |
+| Credenciales inválidas           | `{'correo': 'inexistente@correo.com', 'contraseña': 'incorrecta'}`                 | "Cuenta inexistente"               | Se ingresan datos erróneos que no coinciden con ningún usuario registrado.             |
+| Login exitoso                    | `{'correo': 'walter.sanhueza@fia.cl', 'contraseña': 'contraseña3'}`               | "Sesión iniciada correctamente"    | Usuario registrado correctamente, se permiten las credenciales y se inicia sesión.     |
 
 
 Se adjuntan capturas de las pruebas:<br>
