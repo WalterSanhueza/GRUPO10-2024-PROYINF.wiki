@@ -4,12 +4,11 @@ Para el desarrollo del Hito 3 se hizo uso del framework de Python `unittest`. Se
 
 ## HU06: Registro de usuarios
 
-| Casos de Prueba                   | Entrada (POST data)                                                                                              | Salida esperada                        | Contexto de ejecución                                                                 |
-|----------------------------------|------------------------------------------------------------------------------------------------------------------|----------------------------------------|----------------------------------------------------------------------------------------|
-| Campos vacíos                    | `{'correo': 'javier@javier_javier', 'nombres': 'Walter', 'rut': '', 'contraseña': '', 'envios': ''}`            | REVISARRRR                             | Al registrarse, el usuario no ingresa todos los campos del formulario, por lo que no se concluye el registro. |
-| Usuarios ya registrados          | `{'correo': 'walter.sanhueza@fia.cl', 'nombres': 'Walter Sanhueza', 'rut': '202023564-3', 'contraseña': 'contraseña3', 'envios': 1}` | REVISARRRR                             | Se ingresan datos que coinciden con otro usuario dentro de la base de datos, por lo que el registro no se concluye. |
-| Registro exitoso                 | `{'correo': 'nuevo0@correo.com', 'nombres': 'Usuario0', 'rut': '11111-0', 'contraseña': 'clave0', 'envios': 1}` | REVISAR                                | Se ingresan datos válidos para el registro en cuestión, creando un nuevo usuario. |
-
+| Casos de Prueba                   | Entrada (POST data)                                                                                              | Salida esperada               | Contexto de ejecución                                                                 |
+|----------------------------------|------------------------------------------------------------------------------------------------------------------|-------------------------------|----------------------------------------------------------------------------------------|
+| Campos vacíos                    | `{'correo': 'javier@javier_javier', 'nombres': 'Walter', 'rut': '', 'contraseña': '', 'envios': ''}`            | "Debe llenar todos los campos" | El usuario no ingresa todos los campos del formulario, por lo que no se concluye el registro. |
+| Usuarios ya registrados          | `{'correo': 'walter.sanhueza@fia.cl', 'nombres': 'Walter Sanhueza', 'rut': '202023564-3', 'contraseña': 'contraseña3', 'envios': 1}` | "Error: el usuario ya existe" | Se ingresan datos que coinciden con otro usuario dentro de la base de datos, por lo que el registro no se concluye. |
+| Registro exitoso                 | `{'correo': 'nuevo0@correo.com', 'nombres': 'Usuario0', 'rut': '11111-0', 'contraseña': 'clave0', 'envios': 1}` | "Usuario creado exitosamente." | Se ingresan datos válidos para el registro en cuestión, creando un nuevo usuario. |
 <br>
 Se adjuntan capturas de las pruebas:<br>
 ![Test registro](https://media.discordapp.net/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&=&format=webp&quality=lossless)  
