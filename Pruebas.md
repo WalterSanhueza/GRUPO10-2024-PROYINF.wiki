@@ -13,7 +13,7 @@ A la hora de registrarse los errores más frecuentes van desde el no ingreso en 
 | Registro exitoso                 | `{'correo': 'nuevo0@correo.com', 'nombres': 'Usuario0', 'rut': '11111-0', 'contraseña': 'clave0', 'envios': 1}` | "Usuario creado exitosamente." | Se ingresan datos válidos para el registro en cuestión, creando un nuevo usuario. |
 <br>
 Se adjuntan capturas de las pruebas:<br>
-![Test registro](Img/Image.png)  
+![Test registro](Img/image.png)  
 <br>
 
 ## HU03: Login de usuarios  
