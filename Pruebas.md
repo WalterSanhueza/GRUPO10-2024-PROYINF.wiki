@@ -1,8 +1,8 @@
 ## Resumen
-Para el desarrollo del Hito 3 se hizo uso del framework de Python `unittest`.  
+Para el desarrollo del Hito 3 se hizo uso del framework de Python `unittest`. Se trataron las H06 (registro de usuario), HU03(login de usuarios) Y HU10(envio de boletines por correo electronico).   
 <br>
 
-## H06: Registro de usuarios
+## HU06: Registro de usuarios
 
 | Casos de Prueba                   | Entrada (POST data)                                                                                              | Salida esperada                        | Contexto de ejecución                                                                 |
 |----------------------------------|------------------------------------------------------------------------------------------------------------------|----------------------------------------|----------------------------------------------------------------------------------------|
@@ -15,7 +15,7 @@ Se adjuntan capturas de las pruebas:<br>
 ![Test registro](https://media.discordapp.net/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&=&format=webp&quality=lossless)  
 <br>
 
-## H03: Login de usuarios  
+## HU03: Login de usuarios  
 Para esta HU se desarrollaron tres casos:  
 1. Usuario inválido (campos vacíos o ingreso de datos erróneos o no registrados).  
 2. Usuario válido.  
@@ -35,7 +35,7 @@ Se adjuntan capturas de las pruebas:<br>
 ![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876117370310676/image.png?ex=682caa17&is=682b5897&hm=34ba0e45c28eee0b8ac569c890ebbe954224432b86a335f7706f18448aa53e1a&=&format=webp&quality=lossless&width=601&height=259)  
 <br>
 
-## H10: Posibilidad de enviar boletines a través de correo electrónico  
+## HU10: Posibilidad de enviar boletines a través de correo electrónico  
 Para esta HU fue necesario modificar la creación de usuarios, agregando un campo booleano que permite al usuario decidir si desea recibir notificaciones relacionadas con nuevos boletines. Se evaluaron dos casos: uno en que el usuario activa el check y otro en que no lo hace.
 
 | Casos de Prueba                     | Entrada (POST data)                              | Salida esperada        | Contexto de ejecución                                                     |
