@@ -21,7 +21,7 @@ Para la siguiente HU se desarrollaron 3 casos, siendo: un usuario invalido (camp
 | Login exitoso                    | `email=u1@mail.com&password=123456`         | Código 200, mensaje: “Bienvenido usuario1” o token | Usuario registrado, contraseña correcta                     |
 | Login con contraseña incorrecta | `email=u1@mail.com&password=wrongpass`      | Código 401, mensaje: “Credenciales inválidas”     | Usuario existe, pero la contraseña no coincide              |
 
-Se adjunta capturas de las pruebas:
+Se adjunta capturas de las pruebas:<br>
 ![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876117370310676/image.png?ex=682caa17&is=682b5897&hm=34ba0e45c28eee0b8ac569c890ebbe954224432b86a335f7706f18448aa53e1a&=&format=webp&quality=lossless&width=601&height=259)
 
 
@@ -36,5 +36,5 @@ Para esta HU previamente se tuve que hacer una modificacion en la creacion de us
 
 
 
-Se adjunta capturas de las pruebas:
+Se adjunta capturas de las pruebas:<br>
 ![Test envio correos](https://media.discordapp.net/attachments/1279461942821650498/1373876060436824136/image.png?ex=682caa0a&is=682b588a&hm=d3e77768d5f642e79a9b873f50e7a1d9ebbe4a3df3d008d037dda6df37be5253&=&format=webp&quality=lossless&width=557&height=234)
