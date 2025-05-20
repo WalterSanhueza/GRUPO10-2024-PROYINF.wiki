@@ -22,10 +22,14 @@ Para esta HU se desarrollaron tres casos:
 
 A continuación, se presentan los casos evaluados:
 
-| Casos de Prueba                   | Entrada (POST data)                         | Salida esperada                                    | Contexto de ejecución                          |
-|----------------------------------|---------------------------------------------|----------------------------------------------------|------------------------------------------------|
-| Login exitoso                    | `email=u1@mail.com&password=123456`         | Código 200, mensaje: “Bienvenido usuario1” o token | Usuario registrado, contraseña correcta        |
-| Login con contraseña incorrecta | `email=u1@mail.com&password=wrongpass`      | Código 401, mensaje: “Credenciales inválidas”      | Usuario existe, pero la contraseña no coincide |
+## H03: Login de usuarios
+
+| Casos de Prueba                   | Entrada (POST data)                                                                 | Salida esperada        | Contexto de ejecución                                                                 |
+|----------------------------------|-------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------|
+| Campos vacíos                    | `{'correo': 'ana.gomez@example.com', 'contraseña': ''}`                            | REVISARRRR              | El usuario no completa todos los campos requeridos del formulario de login.            |
+| Credenciales inválidas           | `{'correo': 'inexistente@correo.com', 'contraseña': 'incorrecta'}`                 | REVISARRRR              | Se ingresan datos erróneos que no coinciden con ningún usuario registrado.            |
+| Login exitoso                    | `{'correo': 'walter.sanhueza@fia.cl', 'contraseña': 'contraseña3'}`               | REVISAR                 | Usuario registrado correctamente, se permiten las credenciales y se inicia sesión.     |
+
 
 Se adjuntan capturas de las pruebas:<br>
 ![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876117370310676/image.png?ex=682caa17&is=682b5897&hm=34ba0e45c28eee0b8ac569c890ebbe954224432b86a335f7706f18448aa53e1a&=&format=webp&quality=lossless&width=601&height=259)  
