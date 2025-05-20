@@ -31,7 +31,7 @@ Se adjunta capturas de las pruebas:<br>
 
 
 <br>
-##H10 : Posibilidad de enviar boletines a traves de correo electronico 
+## H10 : Posibilidad de enviar boletines a traves de correo electronico 
 Para esta HU previamente se tuve que hacer una modificacion en la creacion de usuarios, agregando un item boleano que permita al usuario decidir si quiere notificaciones relacionadas a la nueva salida de boletines o no. Previo a lo anterior se estudiaron 2 casos, siendo los que le dieron check o no. 
 
 | Casos de Prueba                     | Entrada (POST data)                                         | Salida esperada           | Contexto de ejecución                                                           |
