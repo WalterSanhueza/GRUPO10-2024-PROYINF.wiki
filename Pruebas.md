@@ -10,7 +10,7 @@ Para el desarrollo del hito 3 se hizo uso de un framework en python Unittest.
 
 <br>
 Se adjunta capturas de las pruebas:<br>
-![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&=&format=webp&quality=lossless)
+![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&=&format=webp&quality=lossless)<br>
 
 
 ## H03: Login de usuarios<br>
