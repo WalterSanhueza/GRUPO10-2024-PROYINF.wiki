@@ -26,13 +26,14 @@ Se adjunta capturas de las pruebas:
 
 
 <br>
-## H10: Posibilidad de enviar boletines a traves de correo electronico 
+## H10 : Posibilidad de enviar boletines a traves de correo electronico 
 Para esta HU previamente se tuve que hacer una modificacion en la creacion de usuarios, agregando un item boleano que permita al usuario decidir si quiere notificaciones relacionadas a la nueva salida de boletines o no. Previo a lo anterior se estudiaron 2 casos, siendo los que le dieron check o no. 
 
-| Casos de Prueba                   | Entrada (POST data)                                   | Salida esperada                             | Contexto de ejecución                                                |
-|----------------------------------|-------------------------------------------------------|---------------------------------------------|----------------------------------------------------------------------|
-| Registro exitoso                 | `username=usuario1&email=u1@mail.com&password=123456` | Código 201, mensaje: “Registro exitoso”     | Usuario nuevo, datos válidos, tabla `usuarios` vacía o sin ese email |
-| Registro con email ya registrado| `username=usuario2&email=u1@mail.com&password=abcdef` | Código 400, mensaje: “Email ya registrado”  | Ya existe `u1@mail.com` en la base de datos                          |
+| Casos de Prueba                     | Entrada (POST data)                                         | Salida esperada           | Contexto de ejecución                                                           |
+|------------------------------------|--------------------------------------------------------------|----------------------------|----------------------------------------------------------------------------------|
+| Boletín subido y check activado    | `correo: minis.terio@minAgri.com, envios: 1`                | Emails enviados…           | Usuario existente con el check de recibir boletines activado                    |
+| Boletín subido y check desactivado | `correo: minis.terio@minAgri.com, envios: 0`                | (No hace nada?)            | Usuario existente con el check de recibir boletines desactivado                 |
+
 
 
 Se adjunta capturas de las pruebas:
