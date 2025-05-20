@@ -3,6 +3,8 @@ Para el desarrollo del Hito 3 se hizo uso del framework de Python `unittest`. Se
 <br>
 
 ## HU06: Registro de usuarios
+A la hora de registrarse los errores más frecuentes van desde el no ingreso en alguno o varios de los campos pedidos o cuando los datos ingresados coinciden a los de la base de datos. Asi nos encontramos con los siguientes casos:
+
 
 | Casos de Prueba                   | Entrada (POST data)                                                                                              | Salida esperada               | Contexto de ejecución                                                                 |
 |----------------------------------|------------------------------------------------------------------------------------------------------------------|-------------------------------|----------------------------------------------------------------------------------------|
@@ -15,9 +17,7 @@ Se adjuntan capturas de las pruebas:<br>
 <br>
 
 ## HU03: Login de usuarios  
-Para esta HU se desarrollaron tres casos:  
-1. Usuario inválido (campos vacíos o ingreso de datos erróneos o no registrados).  
-2. Usuario válido.  
+Para la eleccion de casos se trato los errores más comunes como puede ser el no ingreso de todos los datos, o la no existencia del usuario en la base de datos. Con lo anterior tenemos los siguientes casos:
 
 A continuación, se presentan los casos evaluados:
 
