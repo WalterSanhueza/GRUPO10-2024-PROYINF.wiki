@@ -13,6 +13,7 @@ Durante el proceso de registro, los errores más frecuentes corresponden al ingr
 
 <br>
 Se adjuntan capturas de las pruebas:  
+
 ![Test registro](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/raw/main/Img/image.png)  
 <br>
 
@@ -27,6 +28,7 @@ En esta historia de usuario se consideraron los errores más comunes: el ingreso
 
 <br>
 Se adjuntan capturas de las pruebas:  
+
 ![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876117370310676/image.png?ex=682caa17&is=682b5897&hm=34ba0e45c28eee0b8ac569c890ebbe954224432b86a335f7706f18448aa53e1a&=&format=webp&quality=lossless&width=601&height=259)  
 <br>
 
@@ -40,4 +42,5 @@ Para implementar esta funcionalidad, fue necesario modificar el modelo de usuari
 
 <br>
 Se adjuntan capturas de las pruebas:  
+
 ![Test envío correos](https://media.discordapp.net/attachments/1279461942821650498/1373876060436824136/image.png?ex=682caa0a&is=682b588a&hm=d3e77768d5f642e79a9b873f50e7a1d9ebbe4a3df3d008d037dda6df37be5253&=&format=webp&quality=lossless&width=557&height=234)
