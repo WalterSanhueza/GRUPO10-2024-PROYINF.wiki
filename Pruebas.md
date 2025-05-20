@@ -9,6 +9,8 @@ Para el desarrollo del hito 3 se hizo uso de un framework en python Unittest.
 | Registro con email ya registrado| `username=usuario2&email=u1@mail.com&password=abcdef` | Código 400, mensaje: “Email ya registrado”  | Ya existe `u1@mail.com` en la base de datos                          |
 
 <br>
+Se adjunta capturas de las pruebas:<br>
+![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&=&format=webp&quality=lossless)
 
 
 ## H03: Login de usuarios<br>
