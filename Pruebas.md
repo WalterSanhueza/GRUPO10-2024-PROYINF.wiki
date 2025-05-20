@@ -4,10 +4,11 @@ Para el desarrollo del Hito 3 se hizo uso del framework de Python `unittest`.
 
 ## H06: Registro de usuarios
 
-| Casos de Prueba                    | Entrada (POST data)                                   | Salida esperada                            | Contexto de ejecución                                                |
-|-----------------------------------|-------------------------------------------------------|--------------------------------------------|----------------------------------------------------------------------|
-| Registro exitoso                  | `username=usuario1&email=u1@mail.com&password=123456` | Código 201, mensaje: “Registro exitoso”    | Usuario nuevo, datos válidos, tabla `usuarios` vacía o sin ese email |
-| Registro con email ya registrado | `username=usuario2&email=u1@mail.com&password=abcdef` | Código 400, mensaje: “Email ya registrado” | Ya existe `u1@mail.com` en la base de datos                          |
+| Casos de Prueba                   | Entrada (POST data)                                                                                              | Salida esperada                        | Contexto de ejecución                                                                 |
+|----------------------------------|------------------------------------------------------------------------------------------------------------------|----------------------------------------|----------------------------------------------------------------------------------------|
+| Campos vacíos                    | `{'correo': 'javier@javier_javier', 'nombres': 'Walter', 'rut': '', 'contraseña': '', 'envios': ''}`            | REVISARRRR                             | Al registrarse, el usuario no ingresa todos los campos del formulario, por lo que no se concluye el registro. |
+| Usuarios ya registrados          | `{'correo': 'walter.sanhueza@fia.cl', 'nombres': 'Walter Sanhueza', 'rut': '202023564-3', 'contraseña': 'contraseña3', 'envios': 1}` | REVISARRRR                             | Se ingresan datos que coinciden con otro usuario dentro de la base de datos, por lo que el registro no se concluye. |
+| Registro exitoso                 | `{'correo': 'nuevo0@correo.com', 'nombres': 'Usuario0', 'rut': '11111-0', 'contraseña': 'clave0', 'envios': 1}` | REVISAR                                | Se ingresan datos válidos para el registro en cuestión, creando un nuevo usuario. |
 
 <br>
 Se adjuntan capturas de las pruebas:<br>
