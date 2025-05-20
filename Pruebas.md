@@ -8,12 +8,15 @@ Para el desarrollo del hito 3 se hizo uso de un framework en python Unittest.
 | Registro exitoso                 | `username=usuario1&email=u1@mail.com&password=123456` | Código 201, mensaje: “Registro exitoso”     | Usuario nuevo, datos válidos, tabla `usuarios` vacía o sin ese email |
 | Registro con email ya registrado| `username=usuario2&email=u1@mail.com&password=abcdef` | Código 400, mensaje: “Email ya registrado”  | Ya existe `u1@mail.com` en la base de datos                          |
 
+
+
 <br>
 Se adjunta capturas de las pruebas:<br>
 ![Test registro](https://media.discordapp.net/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&=&format=webp&quality=lossless)<br>
 
 
 ## H03: Login de usuarios<br>
+
 Para la siguiente HU se desarrollaron 3 casos, siendo: un usuario invalido (campos vacios en el correo o usuario, ingreso de datos erroneos u no registrado en la base de datos) y usuarios validos. Sobre los anterior se tiene lo siguiente:
 
 
@@ -28,7 +31,7 @@ Se adjunta capturas de las pruebas:<br>
 
 
 <br>
-## H10 : Posibilidad de enviar boletines a traves de correo electronico 
+##H10 : Posibilidad de enviar boletines a traves de correo electronico 
 Para esta HU previamente se tuve que hacer una modificacion en la creacion de usuarios, agregando un item boleano que permita al usuario decidir si quiere notificaciones relacionadas a la nueva salida de boletines o no. Previo a lo anterior se estudiaron 2 casos, siendo los que le dieron check o no. 
 
 | Casos de Prueba                     | Entrada (POST data)                                         | Salida esperada           | Contexto de ejecución                                                           |
