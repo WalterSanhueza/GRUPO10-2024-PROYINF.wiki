@@ -13,7 +13,7 @@ A la hora de registrarse los errores más frecuentes van desde el no ingreso en 
 | Registro exitoso                 | `{'correo': 'nuevo0@correo.com', 'nombres': 'Usuario0', 'rut': '11111-0', 'contraseña': 'clave0', 'envios': 1}` | "Usuario creado exitosamente." | Se ingresan datos válidos para el registro en cuestión, creando un nuevo usuario. |
 <br>
 Se adjuntan capturas de las pruebas:<br>
-![Test registro](https://media.discordapp.net/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&=&format=webp&quality=lossless)  
+![Test registro](https://media.discordapp.net/attachments/1279461942821650498/1374460406848032899/image.png?ex=682e2181&is=682cd001&hm=7335e69405e2e148629067ec47b602de03b4f5900ac3df0e97a98ed610917715&=&format=webp&quality=lossless)  
 <br>
 
 ## HU03: Login de usuarios  
