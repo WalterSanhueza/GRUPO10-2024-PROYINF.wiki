@@ -29,7 +29,7 @@ En esta historia de usuario se consideraron los errores más comunes: el ingreso
 <br>
 Se adjuntan capturas de las pruebas:  
 
-![Test login](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/raw/main/Img/image.png)  
+![Test login](https://github.com/user-attachments/assets/95f66f8b-2f8a-4fb7-abcc-82ec0818d7d2)
 <br>
 
 ## HU10: Posibilidad de enviar boletines por correo electrónico
