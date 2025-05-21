@@ -14,7 +14,7 @@ Durante el proceso de registro, los errores más frecuentes corresponden al ingr
 <br>
 Se adjuntan capturas de las pruebas:  
 
-![Test registro](https://cdn.discordapp.com/attachments/1279461942821650498/1374460406848032899/image.png?ex=682e2181&is=682cd001&hm=7335e69405e2e148629067ec47b602de03b4f5900ac3df0e97a98ed610917715&)  
+![Test registro](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/raw/main/Img/image.png)  
 <br>
 
 ## HU03: Login de usuarios
