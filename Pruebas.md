@@ -29,7 +29,7 @@ En esta historia de usuario se consideraron los errores más comunes: el ingreso
 <br>
 Se adjuntan capturas de las pruebas:  
 
-![Test login](https://media.discordapp.net/attachments/1279461942821650498/1373876117370310676/image.png?ex=682caa17&is=682b5897&hm=34ba0e45c28eee0b8ac569c890ebbe954224432b86a335f7706f18448aa53e1a&=&format=webp&quality=lossless&width=601&height=259)  
+![Test login](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/raw/main/Img/image.png)  
 <br>
 
 ## HU10: Posibilidad de enviar boletines por correo electrónico
