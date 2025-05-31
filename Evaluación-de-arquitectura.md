@@ -1,6 +1,6 @@
 
 
-## 2. Identificación de Concerns
+## Identificación de Concerns
 
 ### Concern 1: Adaptabilidad ante cambios funcionales frecuentes
 
