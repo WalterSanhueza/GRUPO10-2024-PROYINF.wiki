@@ -1,5 +1,3 @@
-# Evaluación de Arquitectura - Hito 4
-
 ## 1. Introducción
 
 En este documento se presenta una evaluación de la arquitectura actual del sistema desarrollado por el Grupo 10, utilizando como base el método ATAM (Architecture Trade-Off Analysis Method) y el artículo “Toward Agile Architecture” (Bellomo et al., 2015).
