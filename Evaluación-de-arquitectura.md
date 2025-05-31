@@ -11,9 +11,9 @@
 
 ---
 
-### Concern 2: 
+### Concern 2 - Experiencia del usuario y facilidad de uso de la aplicación web:
 
-Experiencia del usuario y facilidad de uso de la aplicación web: Otro de los concern que tenemos en consideración, es que la misma página web sea intuitiva y fácil de usar. Ahora, lo anterior tiene un gran impacto con respecto a la misma arquitectura, ya que nos impulsa a desarrollar un diseño simple y claro para el mismo usuario, lo que también nos lleva a desarrollar ciertos tipos de pruebas para verificar que todo funcione de manera correcta.
+Otro de los concern que tenemos en consideración, es que la misma página web sea intuitiva y fácil de usar. Ahora, lo anterior tiene un gran impacto con respecto a la misma arquitectura, ya que nos impulsa a desarrollar un diseño simple y claro para el mismo usuario, lo que también nos lleva a desarrollar ciertos tipos de pruebas para verificar que todo funcione de manera correcta.
 
 
 ---
