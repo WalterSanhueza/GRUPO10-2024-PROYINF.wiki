@@ -36,3 +36,5 @@ Entre los riesgos asociados, se encuentran posibles vulnerabilidades en el siste
 
 
 ---
+
+## Tradeoffs de los Concerns
