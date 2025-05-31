@@ -23,3 +23,4 @@ Los elementos trabajados son los siguientes:
 * [Modelo de Dominio(Actualizado)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Modelo-de-Dominio(Actualizado))
 * [Proceso descrito por el cliente](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 * [Pruebas](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Pruebas)
+* [Evaluación de arquitectura](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Evaluaci%C3%B3n-de-arquitectura)
