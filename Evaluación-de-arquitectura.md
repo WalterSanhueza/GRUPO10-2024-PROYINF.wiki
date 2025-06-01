@@ -2,14 +2,16 @@
 
 ## Concerns identificados
 
-* **Concern 1: Gestión de errores y validación de datos:** La confiabilidad del sistema depende directamente de una validación rigurosa de los datos ingresados y de un manejo adecuado de errores. Para garantizar un funcionamiento estable, se han incorporado validaciones tanto en el frontend como en el backend, además de pruebas automatizadas para asegurar la robustez ante entradas inválidas o maliciosas. No obstante, este enfoque también introduce mayor complejidad en el código y puede afectar el rendimiento si no se optimiza correctamente.
+* **Concern 1: Publicación y distribución**
+El sistema debe ser capaz de publicar boletines en múltiples formatos y canales, incluyendo páginas web, correos electrónicos y redes sociales. Esto impone exigencias sobre la integración con distintos servicios externos, exportación en formatos estándar (PDF, HTML, etc.) y mantenibilidad de un historial de boletines reutilizables. Además, requiere que la generación de contenido sea confiable, automatizada y flexible.
 
-* **Concern 2: Experiencia del usuario y facilidad de uso:** Dado que el sistema será utilizado por usuarios con distintos niveles técnicos, se ha priorizado una interfaz limpia, intuitiva y accesible. Se rediseñaron flujos y vistas con base en feedback recogido en pruebas anteriores, mejorando la navegación y la presentación de funciones clave. Sin embargo, existe el riesgo de limitar funcionalidades avanzadas en favor de la simplicidad, o generar sobrecarga visual si no se equilibran correctamente las opciones disponibles.
+* **Concern 2: Experiencia del usuario y facilidad de uso**
+El sistema está dirigido a usuarios con distintos niveles técnicos, por lo que se exige una interfaz clara, accesible y fácil de navegar. Funcionalidades como el editor visual (WYSIWYG), la previsualización del boletín, y la traducción automática deben ser intuitivas y no requerir conocimientos técnicos. Esto impacta directamente en la usabilidad, accesibilidad y curva de aprendizaje del sistema.
 
-* **Concern 3: Seguridad y protección de datos:** El sistema gestiona información sensible relacionada con condiciones agrícolas, por lo que se han implementado mecanismos de autenticación, autorización y cifrado de datos. También se consideran registros de acceso y detección de actividades anómalas. Aun así, se deben enfrentar riesgos continuos como vulnerabilidades en bibliotecas externas y la necesidad de mantener una estrategia de seguridad activa frente a nuevas amenazas.
+* **Concern 3: Seguridad y protección de datos**
+Dado que el sistema gestiona información científica y posiblemente sensible (ubicaciones, alertas, tendencias), es fundamental garantizar la seguridad. Esto implica control de acceso con autenticación y roles, respaldo de datos periódicos, cifrado de la información, y monitoreo de posibles vulnerabilidades. El sistema debe estar protegido contra accesos no autorizados y permitir actualizaciones seguras.
 
-
-
+---
 
 ## Impacto de las decisiones arquitectónicas
 
@@ -21,29 +23,38 @@ Las decisiones arquitectónicas tomadas en el sistema tienen efectos directos en
 
 * **Usabilidad:** El diseño de una interfaz visual intuitiva y la implementación de un editor WYSIWYG simplifican el uso del sistema por parte de usuarios no técnicos. El flujo de interacción ha sido optimizado con base en pruebas iterativas y retroalimentación de usuarios, lo que mejora la curva de aprendizaje. Además, la validación en múltiples capas contribuye a una experiencia de usuario más fluida, al evitar errores y dar retroalimentación inmediata. Sin embargo, la búsqueda de simplicidad también impone límites en cuanto a la personalización de ciertas funcionalidades más avanzadas.
 
-
-
+---
 
 ## Análisis sobre el abordamiento de los concerns
 
-En relación con los tres concerns identificados, el sistema implementado ha abordado parcialmente los desafíos implicados, aunque se requieren mejoras adicionales para consolidar una arquitectura robusta y alineada con los atributos de calidad esperados.
+### Concern 1: Publicación y distribución
 
-En cuanto a la gestión de errores y validación de datos, se han incorporado mecanismos básicos de validación tanto en el cliente como en el servidor, permitiendo prevenir errores comunes de entrada. Además, algunas pruebas funcionales han sido incluidas para validar el comportamiento ante datos maliciosos o inconsistentes. Sin embargo, aún es necesario fortalecer el manejo de excepciones en el backend y extender la cobertura de pruebas automatizadas para garantizar la confiabilidad del sistema en escenarios más complejos. La implementación de expresiones regulares, validaciones semánticas y mecanismos de logging estructurado serían pasos siguientes recomendados.
+El sistema permite generar boletines reutilizables y exportables, incluyendo funciones de previsualización y formatos múltiples (HTML, PDF). La integración con canales de publicación aún está en progreso, pero se contemplan mejoras para automatizar el envío por correo electrónico y redes sociales. Se ha avanzado en mantener trazabilidad e historial de boletines, pero falta establecer plantillas dinámicas más robustas.
 
-Respecto a la experiencia del usuario, se han hecho avances significativos a partir de los aprendizajes del Hito 3, como el rediseño del flujo de interacción del editor visual y la simplificación de la interfaz. Se ha trabajado con un enfoque iterativo, incorporando retroalimentación de usuarios reales y aplicando principios básicos de diseño accesible y jerarquía visual. Sin embargo, todavía es necesario realizar pruebas sistemáticas de usabilidad, considerar aspectos de responsividad en múltiples dispositivos y asegurar que la navegación sea consistente en todas las vistas del sistema.
+### Concern 2: Experiencia del usuario y facilidad de uso
 
-En el caso de la seguridad y protección de datos, se ha avanzado en la implementación de autenticación y autorización básica, y se han considerado buenas prácticas para el cifrado de datos en tránsito. No obstante, falta incorporar una política clara de control de acceso, establecer registros de auditoría completos y considerar vulnerabilidades en bibliotecas de terceros. Además, se recomienda evaluar mecanismos como la autenticación multifactor (MFA), revisión periódica de dependencias, y pruebas de penetración (pentesting) para reforzar la seguridad del sistema.
+Se ha desarrollado un editor visual funcional y una estructura de navegación jerárquica basada en pruebas del Hito 3. Estas decisiones mejoran la experiencia para usuarios no técnicos. Sin embargo, aún deben realizarse pruebas sistemáticas de accesibilidad, adaptación a distintos dispositivos y mejora del flujo para evitar errores y sobrecarga visual.
+
+### Concern 3: Seguridad y protección de datos
+
+El sistema incorpora autenticación por roles, control de acceso y se están adoptando prácticas básicas de cifrado. Aún falta implementar respaldo automatizado de información y protocolos para auditoría y trazabilidad. También se recomienda establecer una estrategia activa de actualización y detección de vulnerabilidades en bibliotecas externas o integraciones.
 
 ---
 
 ## Trade-offs de los concerns
 
-La toma de decisiones arquitectónicas para abordar los concerns identificados ha implicado distintos trade-offs que deben ser considerados cuidadosamente.
+### Concern 1: Publicación y distribución
 
-En el caso de la gestión de errores, mejorar la robustez del sistema mediante validaciones exhaustivas puede derivar en un aumento significativo de la complejidad del código y una mayor carga computacional, afectando el rendimiento general del sistema. Por ello, se debe buscar un balance entre validaciones necesarias y eficiencia, priorizando los puntos más críticos del flujo de datos.
+Automatizar la publicación en múltiples canales y formatos aporta gran valor al usuario, pero implica complejidad técnica en la integración con plataformas externas (correo, redes sociales, hosting web). También requiere garantizar compatibilidad con diversos navegadores y dispositivos al exportar en HTML o PDF.
 
-Respecto a la experiencia del usuario, el objetivo de simplificar la interfaz puede generar tensiones con la inclusión de funcionalidades avanzadas. Existe el riesgo de omitir herramientas relevantes para usuarios expertos o agrónomos que requieran mayor control. El desafío está en mantener una UI intuitiva sin sacrificar potencia o flexibilidad, tal vez optando por modos de uso diferenciados o configuración personalizada de la interfaz.
+### Concern 2: Experiencia del usuario y facilidad de uso
 
-En términos de seguridad, la implementación de protocolos robustos de autenticación y encriptación mejora la protección de los datos, pero también puede introducir sobrecarga operativa y afectar la fluidez del sistema si no se gestiona adecuadamente. Además, la necesidad constante de actualización y monitoreo puede generar una deuda operativa si no se automatizan correctamente los procesos de mantenimiento.
+Una interfaz simplificada y accesible favorece a los usuarios con menor experiencia, pero puede limitar la personalización avanzada para usuarios técnicos. El reto está en mantener la sencillez sin restringir funcionalidades clave ni sobrecargar visualmente la interfaz.
 
-En síntesis, la arquitectura debe encontrar un equilibrio entre calidad, complejidad y recursos disponibles. Cada decisión debe ser evaluada no solo por su beneficio inmediato, sino también por su impacto a largo plazo en la mantenibilidad, escalabilidad y experiencia del usuario.
+### Concern 3: Seguridad y protección de datos
+
+Incorporar mecanismos de autenticación, cifrado y control de acceso fortalece la protección del sistema, pero también introduce sobrecarga operativa y complejidad de mantenimiento. Si no se automatizan correctamente los respaldos y las actualizaciones, pueden surgir vulnerabilidades o pérdida de información crítica.
+
+---
+
+
