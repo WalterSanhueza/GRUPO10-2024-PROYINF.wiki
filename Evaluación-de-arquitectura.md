@@ -6,7 +6,7 @@
 El sistema debe ser capaz de publicar boletines dentro de su paginas web, con la opcion de poder compartir en diversos medios como redes sociales, correo  electronico. Esto requiere la exportación en algun formato estándar (PDF, HTML, etc.) y mantenibilidad de un historial de boletines reutilizables. Debe de ser capaz de dar notificaciones cuando aparescan nuevos boletines o noticias relevantes para sus usuarios.
 
 * **Concern 2: Experiencia del usuario y facilidad de uso**
-El sistema está dirigido a usuarios con distintos niveles técnicos, por lo que se exige una interfaz clara, accesible y fácil de navegar. Funcionalidades como el editor visual (WYSIWYG), la previsualización del boletín, y la traducción automática deben ser intuitivas y no requerir conocimientos técnicos. Esto impacta directamente en la usabilidad, accesibilidad y curva de aprendizaje del sistema.
+El sistema está dirigido a usuarios con distintos niveles técnicos, nacionalidades y discapacidades, por lo que se exige una interfaz clara, accesible y fácil de navegar. Una paleta de colores como para los distintos tipos de usuario, la previsualización del boletín, y la traducción automática deben ser intuitivas, entre otras funciones deben ser facilmente de aprender. Esto impacta directamente en la usabilidad, accesibilidad y curva de aprendizaje del sistema.
 
 * **Concern 3: Seguridad y protección de datos**
 Dado que el sistema gestiona información científica y posiblemente sensible (ubicaciones, alertas, tendencias), es fundamental garantizar la seguridad. Esto implica control de acceso con autenticación y roles, respaldo de datos periódicos, cifrado de la información, y monitoreo de posibles vulnerabilidades. El sistema debe estar protegido contra accesos no autorizados y permitir actualizaciones seguras.
@@ -29,7 +29,7 @@ Las decisiones arquitectónicas tomadas en el sistema tienen efectos directos en
 
 ### Concern 1: Publicación y distribución
 
-El sistema permite generar boletines reutilizables y exportables, incluyendo funciones de previsualización y formatos múltiples (HTML, PDF). La integración con canales de publicación aún está en progreso, pero se contemplan mejoras para automatizar el envío por correo electrónico y redes sociales. Se ha avanzado en mantener trazabilidad e historial de boletines, pero falta establecer plantillas dinámicas más robustas.
+El sistema permite generar boletines reutilizables y exportables, incluyendo funciones de previsualización y en formato PDF. En el hito anterior quedo implementada el envio de correos electronicos cuando se agregue un nuevo boletin, no se ha llegado a implementar una forma de compatir el voletin con redes sociales.
 
 ### Concern 2: Experiencia del usuario y facilidad de uso
 
