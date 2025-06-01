@@ -3,7 +3,7 @@
 ## Concerns identificados
 
 * **Concern 1: Publicación y distribución**
-El sistema debe ser capaz de publicar boletines en múltiples formatos y canales, incluyendo páginas web, correos electrónicos y redes sociales. Esto impone exigencias sobre la integración con distintos servicios externos, exportación en formatos estándar (PDF, HTML, etc.) y mantenibilidad de un historial de boletines reutilizables. Además, requiere que la generación de contenido sea confiable, automatizada y flexible.
+El sistema debe ser capaz de publicar boletines dentro de su paginas web, con la opcion de poder compartir en diversos medios como redes sociales, correo  electronico. Esto requiere la exportación en algun formato estándar (PDF, HTML, etc.) y mantenibilidad de un historial de boletines reutilizables. Debe de ser capaz de dar notificaciones cuando aparescan nuevos boletines o noticias relevantes para sus usuarios.
 
 * **Concern 2: Experiencia del usuario y facilidad de uso**
 El sistema está dirigido a usuarios con distintos niveles técnicos, por lo que se exige una interfaz clara, accesible y fácil de navegar. Funcionalidades como el editor visual (WYSIWYG), la previsualización del boletín, y la traducción automática deben ser intuitivas y no requerir conocimientos técnicos. Esto impacta directamente en la usabilidad, accesibilidad y curva de aprendizaje del sistema.
