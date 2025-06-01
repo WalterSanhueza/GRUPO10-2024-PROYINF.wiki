@@ -2,17 +2,11 @@
 
 ## Concerns identificados
 
-### Concern 1: Gestión de errores y validación de datos
+* **Concern 1: Gestión de errores y validación de datos:** La confiabilidad del sistema depende directamente de una validación rigurosa de los datos ingresados y de un manejo adecuado de errores. Para garantizar un funcionamiento estable, se han incorporado validaciones tanto en el frontend como en el backend, además de pruebas automatizadas para asegurar la robustez ante entradas inválidas o maliciosas. No obstante, este enfoque también introduce mayor complejidad en el código y puede afectar el rendimiento si no se optimiza correctamente.
 
-La confiabilidad del sistema depende directamente de una validación rigurosa de los datos ingresados y de un manejo adecuado de errores. Para garantizar un funcionamiento estable, se han incorporado validaciones tanto en el frontend como en el backend, además de pruebas automatizadas para asegurar la robustez ante entradas inválidas o maliciosas. No obstante, este enfoque también introduce mayor complejidad en el código y puede afectar el rendimiento si no se optimiza correctamente.
+* **Concern 2: Experiencia del usuario y facilidad de uso:** Dado que el sistema será utilizado por usuarios con distintos niveles técnicos, se ha priorizado una interfaz limpia, intuitiva y accesible. Se rediseñaron flujos y vistas con base en feedback recogido en pruebas anteriores, mejorando la navegación y la presentación de funciones clave. Sin embargo, existe el riesgo de limitar funcionalidades avanzadas en favor de la simplicidad, o generar sobrecarga visual si no se equilibran correctamente las opciones disponibles.
 
-### Concern 2: Experiencia del usuario y facilidad de uso
-
-Dado que el sistema será utilizado por usuarios con distintos niveles técnicos, se ha priorizado una interfaz limpia, intuitiva y accesible. Se rediseñaron flujos y vistas con base en feedback recogido en pruebas anteriores, mejorando la navegación y la presentación de funciones clave. Sin embargo, existe el riesgo de limitar funcionalidades avanzadas en favor de la simplicidad, o generar sobrecarga visual si no se equilibran correctamente las opciones disponibles.
-
-### Concern 3: Seguridad y protección de datos
-
-El sistema gestiona información sensible relacionada con condiciones agrícolas, por lo que se han implementado mecanismos de autenticación, autorización y cifrado de datos. También se consideran registros de acceso y detección de actividades anómalas. Aun así, se deben enfrentar riesgos continuos como vulnerabilidades en bibliotecas externas y la necesidad de mantener una estrategia de seguridad activa frente a nuevas amenazas.
+* **Concern 3: Seguridad y protección de datos:** El sistema gestiona información sensible relacionada con condiciones agrícolas, por lo que se han implementado mecanismos de autenticación, autorización y cifrado de datos. También se consideran registros de acceso y detección de actividades anómalas. Aun así, se deben enfrentar riesgos continuos como vulnerabilidades en bibliotecas externas y la necesidad de mantener una estrategia de seguridad activa frente a nuevas amenazas.
 
 
 
@@ -21,11 +15,11 @@ El sistema gestiona información sensible relacionada con condiciones agrícolas
 
 Las decisiones arquitectónicas tomadas en el sistema tienen efectos directos en atributos de calidad clave como la seguridad, la escalabilidad y la usabilidad. A continuación, se describe su impacto:
 
-* Seguridad: La adopción de una arquitectura cliente-servidor con autenticación y autorización centralizada ha permitido establecer controles de acceso robustos. La inclusión de cifrado de datos en tránsito, así como la implementación de registros de actividad, refuerzan la protección de información sensible. Estas decisiones mitigan riesgos de accesos no autorizados y aseguran la integridad de los datos. No obstante, requieren mantenimiento constante y revisión de dependencias para prevenir vulnerabilidades.
+* **Seguridad:** La adopción de una arquitectura cliente-servidor con autenticación y autorización centralizada ha permitido establecer controles de acceso robustos. La inclusión de cifrado de datos en tránsito, así como la implementación de registros de actividad, refuerzan la protección de información sensible. Estas decisiones mitigan riesgos de accesos no autorizados y aseguran la integridad de los datos. No obstante, requieren mantenimiento constante y revisión de dependencias para prevenir vulnerabilidades.
 
-* Escalabilidad: La modularización del sistema en componentes independientes (importación de datos, análisis, editor visual, generación de boletines) favorece la escalabilidad horizontal. Esto permite que partes del sistema puedan ser desplegadas o extendidas de forma separada, según la demanda. Asimismo, la separación de responsabilidades facilita la incorporación futura de nuevas fuentes de datos o funciones sin comprometer el núcleo del sistema. Estas decisiones preparan al sistema para adaptarse a un mayor volumen de usuarios o procesamiento de datos.
+* **Escalabilidad:** La modularización del sistema en componentes independientes (importación de datos, análisis, editor visual, generación de boletines) favorece la escalabilidad horizontal. Esto permite que partes del sistema puedan ser desplegadas o extendidas de forma separada, según la demanda. Asimismo, la separación de responsabilidades facilita la incorporación futura de nuevas fuentes de datos o funciones sin comprometer el núcleo del sistema. Estas decisiones preparan al sistema para adaptarse a un mayor volumen de usuarios o procesamiento de datos.
 
-* Usabilidad: El diseño de una interfaz visual intuitiva y la implementación de un editor WYSIWYG simplifican el uso del sistema por parte de usuarios no técnicos. El flujo de interacción ha sido optimizado con base en pruebas iterativas y retroalimentación de usuarios, lo que mejora la curva de aprendizaje. Además, la validación en múltiples capas contribuye a una experiencia de usuario más fluida, al evitar errores y dar retroalimentación inmediata. Sin embargo, la búsqueda de simplicidad también impone límites en cuanto a la personalización de ciertas funcionalidades más avanzadas.
+* **Usabilidad:** El diseño de una interfaz visual intuitiva y la implementación de un editor WYSIWYG simplifican el uso del sistema por parte de usuarios no técnicos. El flujo de interacción ha sido optimizado con base en pruebas iterativas y retroalimentación de usuarios, lo que mejora la curva de aprendizaje. Además, la validación en múltiples capas contribuye a una experiencia de usuario más fluida, al evitar errores y dar retroalimentación inmediata. Sin embargo, la búsqueda de simplicidad también impone límites en cuanto a la personalización de ciertas funcionalidades más avanzadas.
 
 
 
