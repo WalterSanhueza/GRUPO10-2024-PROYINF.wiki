@@ -37,7 +37,3 @@ Conclusión:
 El trabajo realizado en este Hito nos permitió no solo mejorar la arquitectura de nuestro sistema para satisfacer mejor los concerns del cliente, sino también iterar y refinar las HUs desarrolladas previamente, incorporando feedback de pruebas reales y asegurando que el sistema sea escalable, usable y de alto rendimiento.
 
 ---
-
-## ✅ Conclusión:
-
-Se logró iterar y refinar HUs desarrolladas previamente, incorporando el feedback y asegurando que el sistema sea escalable, usable y de alto rendimiento. Solo queda pendiente la implementación de una herramienta de medición y la funcionalidad multiplanar (MPR) para completar la experiencia del usuario en el sistema.
