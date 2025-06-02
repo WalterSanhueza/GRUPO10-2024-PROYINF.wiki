@@ -3,7 +3,7 @@
 ## Concerns identificados
 
 * **Concern 1: Publicación y distribución**
-El sistema debe ser capaz de publicar boletines dentro de su paginas web, con la opcion de poder compartir en diversos medios como redes sociales, correo  electronico. Esto requiere la exportación en algun formato estándar (PDF, HTML, etc.) y mantenibilidad de un historial de boletines reutilizables. Debe de ser capaz de dar notificaciones cuando aparescan nuevos boletines o noticias relevantes para sus usuarios.
+El sistema debe ser capaz de publicar boletines dentro de su paginas web, con la opcion de poder compartir en diversos medios como redes sociales, correo  electronico. Esto requiere la exportación en algun formato estandar PDF y mantenibilidad de un historial de boletines reutilizables. Debe de ser capaz de dar notificaciones cuando aparescan nuevos boletines o noticias relevantes para sus usuarios.
 
 * **Concern 2: Experiencia del usuario y facilidad de uso**
 El sistema está dirigido a usuarios con distintos niveles técnicos, nacionalidades y discapacidades, por lo que se exige una interfaz clara, accesible y fácil de navegar. Una paleta de colores como para los distintos tipos de usuario, la previsualización del boletín, y la traducción automática deben ser intuitivas, entre otras funciones deben ser facilmente de aprender. Esto impacta directamente en la usabilidad, accesibilidad y curva de aprendizaje del sistema.
@@ -17,11 +17,11 @@ Dado que el sistema gestiona información científica y posiblemente sensible (u
 
 Las decisiones arquitectónicas tomadas en el sistema tienen efectos directos en atributos de calidad clave como la seguridad, la escalabilidad y la usabilidad. A continuación, se describe su impacto:
 
-* **Seguridad:** La adopción de una arquitectura cliente-servidor con autenticación y autorización centralizada ha permitido establecer controles de acceso robustos. La inclusión de cifrado de datos en tránsito, así como la implementación de registros de actividad, refuerzan la protección de información sensible. Estas decisiones mitigan riesgos de accesos no autorizados y aseguran la integridad de los datos. No obstante, requieren mantenimiento constante y revisión de dependencias para prevenir vulnerabilidades.
+* **Seguridad:** La adopción de una arquitectura cliente-servidor con autenticación y autorización centralizada ha permitido establecer controles de acceso robustos. La inclusión de cifrado de datos en tránsito, así como la implementación de registros de actividad, refuerzan la protección de información sensible. Estas decisiones mitigan riesgos de accesos no autorizados y aseguran la integridad de los datos. 
 
-* **Escalabilidad:** La modularización del sistema en componentes independientes (importación de datos, análisis, editor visual, generación de boletines) favorece la escalabilidad horizontal. Esto permite que partes del sistema puedan ser desplegadas o extendidas de forma separada, según la demanda. Asimismo, la separación de responsabilidades facilita la incorporación futura de nuevas fuentes de datos o funciones sin comprometer el núcleo del sistema. Estas decisiones preparan al sistema para adaptarse a un mayor volumen de usuarios o procesamiento de datos.
+* **Escalabilidad:** La modularización del sistema en componentes independientes separadas por vistas segun rol del usuario, favorece la escalabilidad horizontal. Esto permite que partes del sistema puedan ser desplegadas o extendidas de forma separada, según la demanda. Asimismo, esta separación de responsabilidades facilita la incorporación futura de nuevas fuentes de datos o funciones sin comprometer el núcleo del sistema. Estas decisiones preparan al sistema para adaptarse a un mayor volumen de usuarios o procesamiento de datos.
 
-* **Usabilidad:** El diseño de una interfaz visual intuitiva y la implementación de un editor WYSIWYG simplifican el uso del sistema por parte de usuarios no técnicos. El flujo de interacción ha sido optimizado con base en pruebas iterativas y retroalimentación de usuarios, lo que mejora la curva de aprendizaje. Además, la validación en múltiples capas contribuye a una experiencia de usuario más fluida, al evitar errores y dar retroalimentación inmediata. Sin embargo, la búsqueda de simplicidad también impone límites en cuanto a la personalización de ciertas funcionalidades más avanzadas.
+* **Usabilidad:** El diseño de una interfaz visual intuitiva simplifican el uso del sistema por parte de usuarios. Además, la validación en múltiples capas contribuye a una experiencia de usuario más fluida, al evitar errores y dar retroalimentación inmediata. Sin embargo, la búsqueda de simplicidad también impone límites en cuanto a la personalización de ciertas funcionalidades más avanzadas.
 
 ---
 
