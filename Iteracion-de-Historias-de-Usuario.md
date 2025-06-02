@@ -1,35 +1,27 @@
-Durante los Hitos 2 y 3, desarrollamos y probamos varias HUs clave para nuestro sistema. En base a la evaluación de la arquitectura y a los resultados obtenidos de las pruebas ejecutadas, se realizaron las siguientes iteraciones:
+## Evaluación del código desarrollado:
 
----
+Durante los Hitos 2 y 3, se desarrollaron y probaron diversas historias de usuario fundamentales para el funcionamiento del sistema. Entre ellas, se incluyeron la autenticación de usuarios mediante login y register, así como la funcionalidad de envío de boletines y notificaciones por correo electrónico.
 
-## Evaluación del código:
+Las pruebas funcionales realizadas permitieron verificar el correcto funcionamiento de los flujos de login y registro de usuarios, así como del proceso de envío de boletines por correo electrónico. Los resultados obtenidos fueron en general positivos: el sistema permitió iniciar sesión, registrar nuevos usuarios y enviar correos sin errores visibles ni interrupciones. Además, se validó que los correos electrónicos enviados contenían la información correspondiente y que eran entregados exitosamente a los destinatarios.
 
-Los resultados de las pruebas del Hito 3 revelaron áreas de mejora en cuanto a la estabilidad del sistema al manejar archivos ZIP grandes con múltiples imágenes DICOM, y la usabilidad del control de navegación entre imágenes. Además, la evaluación de la arquitectura sugirió optimizar la administración de la memoria para evitar ralentizaciones durante la navegación.
+En el caso del formulario de registro, se detectaron algunas limitaciones en la validación de campos, específicamente en cuanto a los caracteres aceptados en el ingreso de contraseñas o nombres de usuario. Aunque no se trató de un fallo funcional crítico, sí representaba una posible fricción para la experiencia del usuario, por lo que se decidió ajustar esa parte del código.
 
 ---
 
 ## Modificaciones realizadas:
 
-- **Optimización de la precarga de imágenes:**  
-  Ajustamos la cantidad de imágenes precargadas para encontrar un equilibrio entre el rendimiento y el uso eficiente de la memoria. Esta modificación asegura que el sistema pueda manejar series de imágenes más grandes sin comprometer la velocidad de navegación.
+Como resultado de las pruebas y revisiones realizadas, se identificó la necesidad de refinar ligeramente el comportamiento del formulario de registro. Las modificaciones se enfocaron principalmente en ampliar la gama de caracteres válidos permitidos en los campos de ingreso de datos, particularmente en contraseñas, las cuales inicialmente rechazaban símbolos comunes que los usuarios suelen utilizar (como !, @, #, entre otros). Esto implicó revisar las expresiones regulares utilizadas para la validación, tanto del lado del cliente (frontend) como del servidor (backend), asegurando coherencia en ambas capas del sistema.
 
-- **Mejoras en la interfaz de usuario:**  
-  Se simplificó la barra de progreso para reflejar con mayor precisión la posición actual en la serie de imágenes, y se ajustaron los controles de navegación para facilitar su uso, especialmente en dispositivos con pantallas más pequeñas.
-
-- **Gestión de archivos ZIP:**  
-  Se refactorizó el código para mejorar el manejo de archivos ZIP grandes, asegurando que todas las imágenes se carguen correctamente y puedan ser visualizadas de manera secuencial sin retrasos.
-
-- **Implementación de zoom en las imágenes:**  
-  Se agregó una herramienta de zoom para acercar o alejar la imagen, lo que facilita a los usuarios una inspección más detallada.
-
-- **Visualización de información de cabecera DICOM:**  
-  Se implementó la visualización de la información de cabecera de las imágenes DICOM, permitiendo a los usuarios acceder a datos importantes sobre las imágenes y tener un mejor contexto y entendimiento.
+Dado que el resto de las funcionalidades evaluadas (login y envío de correos) se comportaron correctamente en todos los escenarios contemplados, no fue necesario realizar cambios adicionales en esos módulos. Las pruebas también confirmaron que los correos se envían con el formato adecuado y que el sistema mantiene un flujo estable, incluso bajo múltiples intentos consecutivos de envío.
 
 ---
 
 ##  Rationale de las decisiones:
 
-La optimización de la precarga fue crucial para mejorar la experiencia del usuario, dado que la navegación entre imágenes es una de las funcionalidades más importantes de la aplicación. Las mejoras en la interfaz de usuario responden a feedback directo de las pruebas del Hito 3, donde se observó que algunos usuarios tenían dificultades para entender el progreso en la serie de imágenes. La refactorización del manejo de archivos ZIP se hizo para asegurar que la plataforma sea capaz de manejar grandes volúmenes de imágenes de manera eficiente, sin afectar el rendimiento general del sistema.
+La decisión de realizar ajustes puntuales en el módulo de registro se basó en la necesidad de mejorar la experiencia del usuario desde el primer punto de contacto con el sistema. Si bien las pruebas confirmaron que la lógica general del registro funcionaba correctamente, la validación excesivamente restrictiva de caracteres podía provocar frustración en usuarios al intentar usar contraseñas complejas, lo que contradecía principios de seguridad y usabilidad. Esta observación surgió directamente a partir de los resultados del testing funcional y de la revisión manual del sistema en distintos navegadores.
 
+Por otro lado, la estabilidad observada en el envío de correos electrónicos validó la decisión de integrar esa funcionalidad en el backend como un servicio desacoplado, lo que permite mantener el sistema escalable y preparado para incorporar nuevos tipos de notificaciones a futuro. Asimismo, el correcto funcionamiento del login confirmó que la arquitectura actual maneja de forma adecuada la autenticación y gestión de sesiones, utilizando buenas prácticas de seguridad.
+
+En conjunto, estas iteraciones no solo permitieron pulir detalles técnicos del sistema, sino también confirmar que el diseño arquitectónico actual responde correctamente a los concerns de seguridad, confiabilidad y usabilidad que se han priorizado durante el desarrollo.
 
 ---
