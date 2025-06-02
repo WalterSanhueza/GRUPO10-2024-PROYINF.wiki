@@ -10,7 +10,7 @@ En el caso del formulario de registro, se detectaron algunas limitaciones en la 
 
 ## Modificaciones realizadas:
 
-Como resultado de las pruebas y revisiones realizadas, se identificó la necesidad de refinar ligeramente el comportamiento del formulario de registro. Las modificaciones se enfocaron principalmente en ampliar la gama de caracteres válidos permitidos en los campos de ingreso de datos, particularmente en contraseñas, las cuales inicialmente rechazaban símbolos comunes que los usuarios suelen utilizar (como !, @, #, entre otros). Esto implicó revisar las expresiones regulares utilizadas para la validación, tanto del lado del cliente (frontend) como del servidor (backend), asegurando coherencia en ambas capas del sistema.
+Como resultado de las pruebas y revisiones realizadas, se identificó la necesidad de refinar ligeramente el comportamiento del formulario de registro y los tipos de datos ocupados para la base de datos para que hubiera una correlación directa con las restricciones del sistema. Las modificaciones se enfocaron principalmente en ampliar la gama de caracteres válidos permitidos en los campos de ingreso de datos. Esto implicó revisar las expresiones regulares utilizadas para la validación, tanto del lado del cliente (frontend) como del servidor (backend), asegurando coherencia en ambas capas del sistema.
 
 Dado que el resto de las funcionalidades evaluadas (login y envío de correos) se comportaron correctamente en todos los escenarios contemplados, no fue necesario realizar cambios adicionales en esos módulos. Las pruebas también confirmaron que los correos se envían con el formato adecuado y que el sistema mantiene un flujo estable, incluso bajo múltiples intentos consecutivos de envío.
 
