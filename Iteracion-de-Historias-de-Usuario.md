@@ -1,5 +1,3 @@
-#  Iteración de Historias de Usuario (HUs)
-
 Durante los Hitos 2 y 3, desarrollamos y probamos varias HUs clave para nuestro sistema. En base a la evaluación de la arquitectura y a los resultados obtenidos de las pruebas ejecutadas, se realizaron las siguientes iteraciones:
 
 ---
