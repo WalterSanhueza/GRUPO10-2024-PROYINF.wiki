@@ -14,7 +14,7 @@ Durante el proceso de registro, los errores más frecuentes corresponden al ingr
 <br>
 Se adjuntan capturas de las pruebas:  
 
-![Test registro](https://cdn.discordapp.com/attachments/1279461942821650498/1373876175755022416/image.png?ex=682dfba5&is=682caa25&hm=dc70fc226016f458d4a9342d14aab93679b5fb2d1abf1d8050058ee53b545f55&)  
+![Test registro](https://discord.com/channels/1279461942821650495/1279461942821650498)  
 <br>
 
 ## HU03: Login de usuarios
