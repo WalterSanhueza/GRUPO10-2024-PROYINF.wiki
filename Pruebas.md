@@ -43,4 +43,4 @@ Para implementar esta funcionalidad, fue necesario modificar el modelo de usuari
 <br>
 Se adjuntan capturas de las pruebas:  
 
-![Test envío correos](https://media.discordapp.net/attachments/1279461942821650498/1373876060436824136/image.png?ex=682caa0a&is=682b588a&hm=d3e77768d5f642e79a9b873f50e7a1d9ebbe4a3df3d008d037dda6df37be5253&=&format=webp&quality=lossless&width=557&height=234)
+![Test envío correos](https://github.com/user-attachments/assets/9f9d66b4-fdbe-4412-adb9-6775ab8853d6)
