@@ -14,9 +14,7 @@ Durante el proceso de registro, los errores más frecuentes corresponden al ingr
 <br>
 Se adjuntan capturas de las pruebas:  
 
-![Test registro](
-![image](https://github.com/user-attachments/assets/9f9d66b4-fdbe-4412-adb9-6775ab8853d6)
-)  
+![Test registro](https://github.com/user-attachments/assets/9f9d66b4-fdbe-4412-adb9-6775ab8853d6)  
 <br>
 
 ## HU03: Login de usuarios
