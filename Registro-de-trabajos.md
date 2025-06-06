@@ -1,5 +1,8 @@
 Aqui se adjunta el registro de trabajo para los Hito 4 y 5:
+
 * **Hito 4:**
+
+
 | Fecha de Registro | Nombre Tarea             | Ámbito de Tarea | Descripción de Trabajo Realizado                                                                                                                                       |
 |-------------------|---------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 2025-05-15        | Envío de boletines por correo | Análisis         | Se identificaron los requisitos del sistema de boletines, incluyendo formatos, frecuencia y audiencia objetivo.                                                        |
