@@ -27,4 +27,4 @@ Los elementos trabajados son los siguientes:
 * [Iteracion de Historias de Usuario](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Iteracion-de-Historias-de-Usuario)
 
 # Registro de trabajo
-* https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Registro-de-trabajos
+* [registros](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Registro-de-trabajos)
