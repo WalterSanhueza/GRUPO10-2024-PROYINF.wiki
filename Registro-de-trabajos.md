@@ -11,4 +11,4 @@ Aqui se adjunta el registro de trabajo para los Hito 4 y 5:
 | 2025-05-18        | Envío de boletines por correo | Pruebas          | Se realizaron pruebas de envío en distintos escenarios, validando formato, entrega y comportamiento ante errores de red.                                               |
 
 
-* **Hito 5:**
+* **Hito 5:(En desarrollo)** 
