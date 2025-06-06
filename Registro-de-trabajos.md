@@ -1,5 +1,8 @@
 Aqui se adjunta el registro de trabajo para los Hito 4 y 5:
 
+* **Hito 3:**
+[link](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/issues/11)
+
 * **Hito 4:**
 
 
