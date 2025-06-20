@@ -29,7 +29,7 @@ Los elementos trabajados son los siguientes:
 * [Mejoramientos de las Historias de Usuarios](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Mejoramientos-de-las-historias-de-usuario)
 * [Pruebas de carga (Apache JMeter)](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Pruebas-de-carga-(Apache-Jmeter))
 
-*[ReEstimación de historias de usuario](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Re-estimaci%C3%B3n-de-historias-de-usuario)
+* [ReEstimación de historias de usuario](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Re-estimaci%C3%B3n-de-historias-de-usuario)
 
 # Registro de trabajo
 * [registros](https://github.com/WalterSanhueza/GRUPO10-2024-PROYINF/wiki/Registro-de-trabajos)
