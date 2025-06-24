@@ -1,10 +1,10 @@
 En el plan de pruebas se diseñaron 3 pruebas de carga: 
 ## 1. Prueba de Inicio de sesión Masivo (login.php)
-* Objetivo: Evaluar la capacidad del sistema para autenticar múltiples usuarios al mismo tiempo sin caídas ni rechazos injustificados.
+* **Objetivo:** Evaluar la capacidad del sistema para autenticar múltiples usuarios al mismo tiempo sin caídas ni rechazos injustificados.
 Configuración: 
-* Cantidad de hilos (usuarios simultáneos): 130 
-* Datos de entrada: 130 pares únicos de correo y contraseña previamente registrados.
-* Método: POST con los parámetros correo y contraseña.
+* **Cantidad de hilos (usuarios simultáneos):** 130 
+* **Datos de entrada:** 130 pares únicos de correo y contraseña previamente registrados.
+* **Método:** POST con los parámetros correo y contraseña.
 
 ## 2. Prueba de Aceptación de Solicitudes (mc.php):
 * Objetivo: Probar cómo responde el servidor al intentar procesar en paralelo la aprobación de múltiples borradores de boletines.
