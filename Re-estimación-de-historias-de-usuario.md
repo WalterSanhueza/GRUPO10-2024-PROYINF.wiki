@@ -14,7 +14,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 ### HU014 - Navegación por teclado
 
-- **Estimación Original (Hito 2):** 5 puntos  
+- **Estimación anterior:** 13 puntos  
 - **Nueva Estimación:** 8 puntos  
 - **Justificación del Cambio:** La inspección de accesibilidad evidenció deficiencias en la navegación por teclado, como etiquetas no asociadas a elementos interactivos (`label` sin `for`) y manejo incompleto del foco. Estos ajustes requieren refactorización de varios componentes y pruebas exhaustivas, justificando un alza en la estimación.
 
@@ -22,7 +22,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 ### HU013 - Contraste de Colores Adecuado
 
-- **Estimación Original (Hito 2):** 3 puntos  
+- **Estimación anterior:** 20 puntos  
 - **Nueva Estimación:** 5 puntos  
 - **Justificación del Cambio:** Se detectaron problemas relacionados al uso de colores poco accesibles y elementos sin distinción clara para usuarios con baja visión. Aumenta la estimación por la necesidad de revisar estilos, aplicar herramientas de verificación (como Lighthouse) y ajustar CSS con criterios de accesibilidad.
 
@@ -30,7 +30,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 ### HU012 - Notificaciones de actualizaciones
 
-- **Estimación Original (Hito 2):** 4 puntos  
+- **Estimación anterior:** 13 puntos  
 - **Nueva Estimación:** 6 puntos  
 - **Justificación del Cambio:** El análisis de código mostró funciones sin manejo adecuado de errores ni validación de respuestas de red al recibir cambios del sistema. Esto implica mejorar el sistema de notificaciones para evitar fallos silenciosos, así como validar los datos y eventos asíncronos.
 
@@ -38,7 +38,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 ### HU011 - Posibilidad de exportar boletines en diferentes formatos
 
-- **Estimación Original (Hito 2):** 6 puntos  
+- **Estimación anterior:** 20 puntos  
 - **Nueva Estimación:** 8 puntos  
 - **Justificación del Cambio:** La exportación en múltiples formatos (PDF, DOCX, etc.) requiere una correcta estructuración del contenido y conversión entre formatos. Se detectaron problemas en el manejo de archivos y en la generación de contenido dinámico. Esto requiere integración de librerías adicionales, validación de datos exportables y pruebas de compatibilidad.
 
@@ -46,7 +46,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 ### HU010 - Posibilidad de enviar boletines a través de correo electrónico
 
-- **Estimación Original (Hito 2):** 5 puntos  
+- **Estimación anterior:** 8 puntos  
 - **Nueva Estimación:** 7 puntos  
 - **Justificación del Cambio:** El envío de boletines implicó desafíos no considerados inicialmente: integración con servicios de correo, validación de destinatarios y gestión de errores. Además, la inspección identificó código duplicado y lógica acoplada que afecta la mantenibilidad del módulo de envío.
 
@@ -54,7 +54,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 ### HU009 - Interfaz del sistema en varios lenguajes
 
-- **Estimación Original (Hito 2):** 4 puntos  
+- **Estimación anterior:** 20 puntos  
 - **Nueva Estimación:** 7 puntos  
 - **Justificación del Cambio:** Aunque se planteó como una simple traducción de textos, la implementación de i18n mostró ser más compleja por la estructura actual del código. SonarQube reportó cadenas de texto hardcodeadas que requieren reemplazo por referencias a archivos de localización, lo cual implica refactorizar varios componentes y rehacer pruebas.
 
