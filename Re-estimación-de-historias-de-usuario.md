@@ -48,7 +48,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 8 puntos  
 - **Nueva Estimación:** 7 puntos  
-- **Justificación del Cambio:** Esta funcionalidad incluye integración con servicios de correo, validación de entradas y manejo de errores. La necesidad de desacoplar lógica duplicada detectada en la inspección justifica mantener una estimación alta debido a los riesgos asociados.
+- **Justificación del Cambio:** La implementación del envío de boletines por correo electrónico requirió más trabajo del inicialmente previsto. Se utilizó PHPMailer, lo que implicó integrar una librería externa, configurar correctamente los parámetros SMTP, y resolver temas de autenticación como la generación de contraseñas específicas de aplicación. También fue necesario crear y validar una cuenta de correo institucional para las pruebas, además de manejar y arreglar detalles para el correcto funcionamiento de la API (como credenciales inválidas, modificación de la BDD, puertos bloqueados o restricciones de spam). Este conjunto de tareas técnicas, más las pruebas funcionales necesarias y lo poco relacionados que estábamos con la misma API, justifican una estimación alta dentro de la escala.
 
 ---
 
