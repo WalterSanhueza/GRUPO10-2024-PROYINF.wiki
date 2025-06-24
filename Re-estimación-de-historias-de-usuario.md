@@ -16,7 +16,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 13 puntos  
 - **Nueva Estimación:** 2 puntos  
-- **Justificación del Cambio:** La inspección de accesibilidad evidenció deficiencias en la navegación por teclado, como etiquetas no asociadas a elementos interactivos (`label` sin `for`) y manejo incompleto del foco. Estos ajustes requieren refactorización de varios componentes y pruebas exhaustivas, justificando un alza en la estimación.
+- **Justificación del Cambio:** Si bien se detectaron detalles relacionados con el foco y etiquetas accesibles, la solución involucra ajustes puntuales en componentes ya desarrollados. Gracias a la modularidad del frontend, la tarea se reduce a una intervención localizada, fácilmente verificable mediante herramientas de accesibilidad automática.
 
 ---
 
@@ -24,7 +24,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 20 puntos  
 - **Nueva Estimación:** 4 puntos  
-- **Justificación del Cambio:** Se detectaron problemas relacionados al uso de colores poco accesibles y elementos sin distinción clara para usuarios con baja visión. Aumenta la estimación por la necesidad de revisar estilos, aplicar herramientas de verificación (como Lighthouse) y ajustar CSS con criterios de accesibilidad.
+- **Justificación del Cambio:** La corrección del contraste implica actualizar algunas clases CSS y revisar estilos visuales. Si bien es importante en términos de accesibilidad, la solución no requiere refactorización profunda ni cambios funcionales, por lo que se cataloga como una tarea de complejidad media-baja.
 
 ---
 
@@ -32,7 +32,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 13 puntos  
 - **Nueva Estimación:** 7 puntos  
-- **Justificación del Cambio:** El análisis de código mostró funciones sin manejo adecuado de errores ni validación de respuestas de red al recibir cambios del sistema. Esto implica mejorar el sistema de notificaciones para evitar fallos silenciosos, así como validar los datos y eventos asíncronos.
+- **Justificación del Cambio:** La gestión de eventos asincrónicos y el tratamiento de errores requiere una reestructuración del sistema de notificaciones. Además, se deben validar respuestas del backend y considerar pruebas en múltiples escenarios, lo cual implica una tarea compleja y crítica para la experiencia de usuario.
 
 ---
 
@@ -40,7 +40,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 20 puntos  
 - **Nueva Estimación:** 5 puntos  
-- **Justificación del Cambio:** La exportación en múltiples formatos (PDF, DOCX, etc.) requiere una correcta estructuración del contenido y conversión entre formatos. Se detectaron problemas en el manejo de archivos y en la generación de contenido dinámico. Esto requiere integración de librerías adicionales, validación de datos exportables y pruebas de compatibilidad.
+- **Justificación del Cambio:** Si bien la exportación multi-formato es relevante, actualmente se cuenta con bibliotecas de soporte que facilitan la tarea. Se requerirá una configuración adecuada y pruebas de formato, pero sin una reestructuración mayor del sistema.
 
 ---
 
@@ -48,7 +48,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 8 puntos  
 - **Nueva Estimación:** 7 puntos  
-- **Justificación del Cambio:** El envío de boletines implicó desafíos no considerados inicialmente: integración con servicios de correo, validación de destinatarios y gestión de errores. Además, la inspección identificó código duplicado y lógica acoplada que afecta la mantenibilidad del módulo de envío.
+- **Justificación del Cambio:** Esta funcionalidad incluye integración con servicios de correo, validación de entradas y manejo de errores. La necesidad de desacoplar lógica duplicada detectada en la inspección justifica mantener una estimación alta debido a los riesgos asociados.
 
 ---
 
@@ -56,10 +56,10 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 20 puntos  
 - **Nueva Estimación:** 9 puntos  
-- **Justificación del Cambio:** Aunque se planteó como una simple traducción de textos, la implementación de i18n mostró ser más compleja por la estructura actual del código. SonarQube reportó cadenas de texto hardcodeadas que requieren reemplazo por referencias a archivos de localización, lo cual implica refactorizar varios componentes y rehacer pruebas.
+- **Justificación del Cambio:** La implementación de i18n implica un refactor significativo debido a la presencia de textos hardcodeados. Si bien existen herramientas que facilitan la localización, el impacto en componentes clave y la necesidad de pruebas exhaustivas hacen de esta una tarea compleja y transversal.
 
 ---
 
 ## Análisis de la Reestimación
 
-La reestimación reflejó una mayor complejidad técnica y de integración que la considerada originalmente. La inspección de código permitió evidenciar malas prácticas como duplicación de lógica, errores de accesibilidad y problemas de mantenibilidad que afectan directamente el esfuerzo necesario. Esta evaluación permitirá una mejor planificación y priorización en futuros hitos, elevando la calidad y robustez del sistema.
+La nueva estimación se ajusta a una mejor comprensión del alcance real de cada historia de usuario. Gracias a la experiencia previa y la inspección detallada del código con herramientas como SonarQube, fue posible identificar qué tareas requerían menos esfuerzo del estimado inicial, y cuáles implican una mayor intervención técnica. Esto permite una planificación más precisa para próximos hitos, enfocada en calidad, eficiencia y sostenibilidad del sistema.
