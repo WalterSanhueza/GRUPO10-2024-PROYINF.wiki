@@ -49,22 +49,5 @@ El sistema no alcanzó completamente el resultado esperado:
 
 ---
 
-### Evaluación según la pauta del Hito 5
-
-| Criterio                                                                 | Cumple |
-|--------------------------------------------------------------------------|--------|
-| Diseño de 3 pruebas de carga distintas                                   | ✔️     |
-| Ejecución de al menos una prueba con resultados documentados             | ✔️     |
-| Presentación del gráfico de tiempos de respuesta                         | ✔️     |
-| Explicación del resultado esperado                                       | ✔️     |
-| Explicación y análisis de si se alcanzó el resultado esperado y por qué | ✔️     |
-
----
-
-### Conclusión
-
-Aunque el sistema no cumplió completamente con el objetivo funcional de la prueba (autenticar 4000 usuarios sin fallos), el diseño, ejecución, documentación y análisis de la prueba cumplen con todos los criterios establecidos en la pauta del Hito 5.  
-Por tanto, esta sección es evaluable con nota máxima.
-
 ### Response time
 ![imagen](https://cdn.discordapp.com/attachments/1370174713220825088/1386915131560296579/image.png?ex=685b70df&is=685a1f5f&hm=bbabfe137572eea2d3ca0b48648588f1a26621250b0cfe273b49bf8b111938a2&)
