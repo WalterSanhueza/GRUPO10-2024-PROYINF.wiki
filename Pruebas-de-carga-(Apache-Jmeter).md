@@ -1,8 +1,8 @@
 En el plan de pruebas se diseñaron 3 pruebas de carga: 
 ## 1. Prueba de Inicio de sesión Masivo (login.php)
 * **Objetivo:** Evaluar la capacidad del sistema para autenticar múltiples usuarios al mismo tiempo sin caídas ni rechazos injustificados.
-* **Cantidad de hilos (usuarios simultáneos):** 130 
-* **Datos de entrada:** 130 pares únicos de correo y contraseña previamente registrados.
+* **Cantidad de hilos (usuarios simultáneos):** 4000 
+* **Datos de entrada:** 4000 pares únicos de correo y contraseña previamente registrados.
 * **Método:** POST con los parámetros correo y contraseña.
 
 ## 2. Prueba de Aceptación de Borradores (mc.php):
@@ -17,9 +17,9 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 * **Método:** POST al formulario de cc.php.
 
 ## Ejecución de las prueba de Inicio de sesión Masivo:
-* Solicitudes exitosas: 73
-* Solicitudes fallidas: 57
-* Tasa de éxito: ~56%
+* Solicitudes exitosas: ~5200
+* Solicitudes fallidas: ~2800
+* Tasa de éxito: ~65%
 * Observaciones: 
 Se identificó un cuello de botella a nivel de servidor o base de datos que limitó la cantidad de inicios de sesión procesados simultáneamente.
 
