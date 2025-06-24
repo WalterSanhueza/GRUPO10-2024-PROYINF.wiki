@@ -17,13 +17,13 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 * **Método:** POST al formulario de cc.php.
 
 ## Ejecuciones de las pruebas de inicio de sesión masivo y aceptación de Borradores
-### Inicio de sesión: 
+### 1. Inicio de sesión: 
 * Solicitudes exitosas: 73
 * Solicitudes fallidas: 57
 * Tasa de éxito: ~56%
 * Observaciones: 
 Se identificó un cuello de botella a nivel de servidor o base de datos que limitó la cantidad de inicios de sesión procesados simultáneamente.
-### Aceptación de borradores: 
+### 2. Aceptación de borradores: 
 * Solicitudes exitosas: 42
 * Solicitudes fallidas: 31
 * Tasa de éxito: ~57.5%
