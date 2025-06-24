@@ -19,6 +19,6 @@ Configuración:
 * **Datos de entrada:** 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
 * **Método:** POST al formulario de cc.php.
 
-## Ejecución de las pruebas de inicio de sesión masivo y aceptación de Bobrradores
+## Ejecución de las pruebas de inicio de sesión masivo y aceptación de Borradores
 ### Response time
 ### Explicación
