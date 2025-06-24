@@ -8,3 +8,4 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 ## 3. Registro de usuario:
 ## Ejecución
 ### Response time
+### Explicación
