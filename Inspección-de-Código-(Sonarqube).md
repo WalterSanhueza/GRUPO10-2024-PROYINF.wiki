@@ -14,13 +14,21 @@ La inspección se llevo a cabo a traves de Sonarqube, donde se resolvieron 3 qua
 - **Prioridad:** Alta (Bloqueante)
 - **Recomendación:** Revocar la contraseña comprometida de forma inmediata y reemplazarla por una gestionada de forma segura (por ejemplo, mediante `.env`, AWS Secrets Manager, Azure Key Vault o HashiCorp Vault). Además, eliminarla del historial del repositorio y aplicar controles automáticos (como validaciones en `pre-commit`) para evitar futuras exposiciones.
 
-* *Maintainability:*
-    - Descripción:
-    - Prioridad:
-    - Recomendación:
+
+### Uso incorrecto de paréntesis en `include`
+
 ![Texto alternativo](https://media.discordapp.net/attachments/1370174713220825088/1385759730768543784/image.png?ex=68573cd1&is=6855eb51&hm=1c4553cd81fe243541abebae804a339e85f4cfe9c96b834f86222ce552bda0a0&=&format=webp&quality=lossless&width=1855&height=346)
-* *Reliability:*
-    - Descripción:
-    - Prioridad:
-    - Recomendación:
+
+- **Descripción:** SonarQube sugiere **eliminar los paréntesis** en la llamada a `include`. Aunque no genera un error de ejecución, el uso de paréntesis en esta construcción puede causar confusión, ya que `include` y `require` no son funciones, sino construcciones del lenguaje. Eliminar los paréntesis mejora la legibilidad y evita posibles malentendidos.
+- **Etiquetas:** Maintainability, Intentionality, pitfall
+- **Tipo de Issue:** Code Smell
+- **Impacto en Mantenibilidad:** Crítico
+- **Esfuerzo Estimado para Resolver:** 2 minutos
+- **Prioridad:** Alta (Crítica)
+- **Recomendación:** Eliminar los paréntesis del `include`, siguiendo la sintaxis estándar recomendada:  
+  ```php
+  include 'archivo.php';  // correcto  
+  include('archivo.php'); // menos recomendable
+
+
 ![Texto alternativo](https://media.discordapp.net/attachments/1370174713220825088/1385759837446737952/image.png?ex=68573ceb&is=6855eb6b&hm=285fb312862174c4401ce690cce3541ba2990de5aff9ebb6092aa156b04b2271&=&format=webp&quality=lossless&width=1855&height=294)
