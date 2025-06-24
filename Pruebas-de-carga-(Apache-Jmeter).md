@@ -16,7 +16,7 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 * **Datos de entrada:** 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
 * **Método:** POST al formulario de cc.php.
 
-## Resultados tras la Ejecución de las pruebas de inicio de sesión masivo y aceptación de Borradores
+## Ejecuciones de las pruebas de inicio de sesión masivo y aceptación de Borradores
 ### Inicio de sesión: 
 * Solicitudes exitosas: 73
 * Solicitudes fallidas: 57
