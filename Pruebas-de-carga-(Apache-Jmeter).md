@@ -24,4 +24,5 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 Se identificó un cuello de botella a nivel de servidor o base de datos que limitó la cantidad de inicios de sesión procesados simultáneamente.
 
 ### Response time
+![imagen](loadtests/ResponseTimeGraph.png)
 ### Explicación
