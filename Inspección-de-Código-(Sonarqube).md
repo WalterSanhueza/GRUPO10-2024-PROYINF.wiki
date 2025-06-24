@@ -32,3 +32,23 @@ La inspección se llevo a cabo a traves de Sonarqube, donde se resolvieron 3 qua
 
 
 ![Texto alternativo](https://media.discordapp.net/attachments/1370174713220825088/1385759837446737952/image.png?ex=68573ceb&is=6855eb6b&hm=285fb312862174c4401ce690cce3541ba2990de5aff9ebb6092aa156b04b2271&=&format=webp&quality=lossless&width=1855&height=294)
+## Issues Detectados
+
+### Reemplazar include con include_once
+
+- Descripción: SonarQube recomienda reemplazar la sentencia include por include_once para asegurar que el archivo solo sea incluido una vez durante la ejecución del script. Esto previene errores como redefiniciones de funciones, clases o constantes si se incluye accidentalmente más de una vez.
+
+- Etiquetas: Reliability, Consistency
+
+- Tipo de Issue: Bug
+
+- Impacto en Mantenibilidad: Medio
+
+- Esfuerzo Estimado para Resolver: 5 minutos
+
+- Prioridad: Menor
+
+- Recomendación: Sustituir la instrucción include por include_once para mejorar la fiabilidad del código. Ejemplo:
+  ```php
+  // Recomendado
+  include_once 'archivo.php';
