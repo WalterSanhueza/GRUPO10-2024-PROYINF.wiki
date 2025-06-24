@@ -16,18 +16,13 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 * **Datos de entrada:** 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
 * **Método:** POST al formulario de cc.php.
 
-## Ejecuciones de las pruebas de inicio de sesión masivo y aceptación de Borradores
+## Ejecución de las pruebas de aceptación de Borradores
 ### 1. Inicio de sesión: 
 * Solicitudes exitosas: 73
 * Solicitudes fallidas: 57
 * Tasa de éxito: ~56%
 * Observaciones: 
 Se identificó un cuello de botella a nivel de servidor o base de datos que limitó la cantidad de inicios de sesión procesados simultáneamente.
-### 2. Aceptación de borradores: 
-* Solicitudes exitosas: 42
-* Solicitudes fallidas: 31
-* Tasa de éxito: ~57.5%
-* Observaciones: 
-Varias solicitudes fueron rechazadas o no surtieron efecto, posiblemente por condiciones de carrera, o porque múltiples hilos intentaron aceptar el mismo borrador.
+
 ### Response time
 ### Explicación
