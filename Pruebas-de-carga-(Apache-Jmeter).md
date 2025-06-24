@@ -7,4 +7,4 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 ## 2. Aceptar borradores:
 ## 3. Registro de usuario:
 ## Ejecución
-# Response time
+### Response time
