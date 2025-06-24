@@ -15,7 +15,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 ### HU014 - Navegación por teclado
 
 - **Estimación anterior:** 13 puntos  
-- **Nueva Estimación:** 8 puntos  
+- **Nueva Estimación:** 2 puntos  
 - **Justificación del Cambio:** La inspección de accesibilidad evidenció deficiencias en la navegación por teclado, como etiquetas no asociadas a elementos interactivos (`label` sin `for`) y manejo incompleto del foco. Estos ajustes requieren refactorización de varios componentes y pruebas exhaustivas, justificando un alza en la estimación.
 
 ---
