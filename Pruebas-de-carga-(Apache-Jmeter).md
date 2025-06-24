@@ -16,7 +16,7 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 * **Datos de entrada:** 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
 * **Método:** POST al formulario de cc.php.
 
-## Ejecución de las pruebas de Inicio de sesión:
+## Ejecución de las prueba de Inicio de sesión Masivo:
 * Solicitudes exitosas: 73
 * Solicitudes fallidas: 57
 * Tasa de éxito: ~56%
