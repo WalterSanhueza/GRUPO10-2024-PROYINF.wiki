@@ -21,13 +21,13 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 * Solicitudes exitosas: 73
 * Solicitudes fallidas: 57
 * Tasa de éxito: ~56%
-<br> Observaciones: 
+* Observaciones: 
 Se identificó un cuello de botella a nivel de servidor o base de datos que limitó la cantidad de inicios de sesión procesados simultáneamente.
 ### Aceptación de borradores: 
 * Solicitudes exitosas: 42
 * Solicitudes fallidas: 31
 * Tasa de éxito: ~57.5%
-Observaciones: 
+* Observaciones: 
 Varias solicitudes fueron rechazadas o no surtieron efecto, posiblemente por condiciones de carrera, o porque múltiples hilos intentaron aceptar el mismo borrador.
 ### Response time
 ### Explicación
