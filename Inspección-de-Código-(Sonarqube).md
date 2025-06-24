@@ -6,7 +6,7 @@ La inspección se llevo a cabo a traves de Sonarqube, donde se resolvieron 3 qua
 
 ### Contraseña comprometida
 
-- **Descripción:** SonarQube ha detectado una contraseña comprometida directamente en el código fuente. Esto representa una vulnerabilidad crítica que puede permitir accesos no autorizados al sistema. Se recomienda revocar la contraseña y eliminarla tanto del código como del historial de versiones.
+- **Descripción:** SonarQube detecto una contraseña comprometida directamente en el código fuente. Esto representa una vulnerabilidad crítica que puede permitir accesos no autorizados al sistema. 
 - **Etiquetas:** Security, Vulnerability, Blocker, Responsibility, CWE
 - **Tipo de Issue:** Vulnerabilidad
 - **Impacto en Mantenibilidad:** Alto
