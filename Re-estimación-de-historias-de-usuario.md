@@ -56,7 +56,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 
 - **Estimación anterior:** 20 puntos  
 - **Nueva Estimación:** 9 puntos  
-- **Justificación del Cambio:** La implementación de i18n implica un refactor significativo debido a la presencia de textos hardcodeados. Si bien existen herramientas que facilitan la localización, el impacto en componentes clave y la necesidad de pruebas exhaustivas hacen de esta una tarea compleja y transversal.
+- **Justificación del Cambio:** La implementación implico varios problemas al momento de realizar la interfaz multilenguaje. Se ocuparon en un inicio herramientas API para esta tarea pero existían problemas para mantener estas en el tiempo, por lo que se decidió de manera unánime realizar un diccionario manual con las palabras ocupadas en la interfaz de la pagina, esta tarea resulto en una carga de trabajo mas alta a la esperada en un inicio.
 
 ---
 
