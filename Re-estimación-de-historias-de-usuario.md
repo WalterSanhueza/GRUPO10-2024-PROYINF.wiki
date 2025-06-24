@@ -23,7 +23,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 ### HU013 - Contraste de Colores Adecuado
 
 - **Estimación anterior:** 20 puntos  
-- **Nueva Estimación:** 5 puntos  
+- **Nueva Estimación:** 4 puntos  
 - **Justificación del Cambio:** Se detectaron problemas relacionados al uso de colores poco accesibles y elementos sin distinción clara para usuarios con baja visión. Aumenta la estimación por la necesidad de revisar estilos, aplicar herramientas de verificación (como Lighthouse) y ajustar CSS con criterios de accesibilidad.
 
 ---
@@ -31,7 +31,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 ### HU012 - Notificaciones de actualizaciones
 
 - **Estimación anterior:** 13 puntos  
-- **Nueva Estimación:** 6 puntos  
+- **Nueva Estimación:** 7 puntos  
 - **Justificación del Cambio:** El análisis de código mostró funciones sin manejo adecuado de errores ni validación de respuestas de red al recibir cambios del sistema. Esto implica mejorar el sistema de notificaciones para evitar fallos silenciosos, así como validar los datos y eventos asíncronos.
 
 ---
@@ -39,7 +39,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 ### HU011 - Posibilidad de exportar boletines en diferentes formatos
 
 - **Estimación anterior:** 20 puntos  
-- **Nueva Estimación:** 8 puntos  
+- **Nueva Estimación:** 5 puntos  
 - **Justificación del Cambio:** La exportación en múltiples formatos (PDF, DOCX, etc.) requiere una correcta estructuración del contenido y conversión entre formatos. Se detectaron problemas en el manejo de archivos y en la generación de contenido dinámico. Esto requiere integración de librerías adicionales, validación de datos exportables y pruebas de compatibilidad.
 
 ---
@@ -55,7 +55,7 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
 ### HU009 - Interfaz del sistema en varios lenguajes
 
 - **Estimación anterior:** 20 puntos  
-- **Nueva Estimación:** 7 puntos  
+- **Nueva Estimación:** 9 puntos  
 - **Justificación del Cambio:** Aunque se planteó como una simple traducción de textos, la implementación de i18n mostró ser más compleja por la estructura actual del código. SonarQube reportó cadenas de texto hardcodeadas que requieren reemplazo por referencias a archivos de localización, lo cual implica refactorizar varios componentes y rehacer pruebas.
 
 ---
