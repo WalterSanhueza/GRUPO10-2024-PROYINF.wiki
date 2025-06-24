@@ -24,5 +24,5 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 Se identificó un cuello de botella a nivel de servidor o base de datos que limitó la cantidad de inicios de sesión procesados simultáneamente.
 
 ### Response time
-![imagen](loadtests/ResponseTimeGraph.png)
+![imagen](https://cdn.discordapp.com/attachments/1370174713220825088/1386912054878932992/image.png?ex=685b6e01&is=685a1c81&hm=2272d35138d2d485cd94c12be6ea6b54dba468793db9af3222fb2d47190783d9&)
 ### Explicación
