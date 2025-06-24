@@ -18,15 +18,6 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 
 ## Evaluación de Prueba de Carga: Inicio de Sesión Masivo (`login.php`)
 
-### Objetivo de la prueba
-
-Evaluar la capacidad del sistema para autenticar múltiples usuarios al mismo tiempo sin caídas ni rechazos injustificados.  
-- Cantidad de hilos (usuarios simultáneos): **4000**  
-- Datos de entrada: **4000 pares únicos de correo y contraseña previamente registrados**  
-- Método: `POST` con los parámetros `correo` y `contraseña`
-
----
-
 ### Resultado esperado
 
 Se esperaba que el sistema pudiera:
