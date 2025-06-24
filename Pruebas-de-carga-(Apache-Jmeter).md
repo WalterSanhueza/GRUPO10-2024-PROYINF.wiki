@@ -7,17 +7,17 @@ Configuración:
 * **Método:** POST con los parámetros correo y contraseña.
 
 ## 2. Prueba de Aceptación de Solicitudes (mc.php):
-* Objetivo: Probar cómo responde el servidor al intentar procesar en paralelo la aprobación de múltiples borradores de boletines.
+* **Objetivo:** Probar cómo responde el servidor al intentar procesar en paralelo la aprobación de múltiples borradores de boletines.
 Configuración: 
-* Cantidad de hilos (usuarios simultáneos): 73 bibliotecólogas. 
-* Datos de entrada: 73 ID's únicos de borradores pendientes, previamente generados en la base de datos.
-* Método: POST con el parámetro id.
+* **Cantidad de hilos (usuarios simultáneos):** 73 bibliotecólogas. 
+* **Datos de entrada:** 73 ID's únicos de borradores pendientes, previamente generados en la base de datos.
+* **Método:** POST con el parámetro id.
 ## 3. Prueba de Registro Masivo de Usuarios (cc.php):
-* Objetivo: Testear la capacidad del sistema para crear múltiples cuentas de usuario simultáneamente desde el formulario de registro.
+* **Objetivo:** Testear la capacidad del sistema para crear múltiples cuentas de usuario simultáneamente desde el formulario de registro.
 Configuración:
-* Cantidad de hilos (usuarios simultáneos): 130. 
-* Datos de entrada: 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
-* Método: POST al formulario de cc.php.
+* **Cantidad de hilos (usuarios simultáneos):** 130. 
+* **Datos de entrada:** 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
+* **Método:** POST al formulario de cc.php.
 
 ## Ejecución
 ### Response time
