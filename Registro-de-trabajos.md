@@ -24,4 +24,3 @@ Aqui se adjunta el registro de trabajo para los Hito 4 y 5:
 | 2025-06-02        | Resultados y razonamiento de pruebas                     | Análisis         | Se analizaron los tiempos de respuesta obtenidos en la prueba de carga, explicando por qué se lograron (o no) los resultados esperados. |
 | 2025-06-02        | Documentación de inspección de código con SonarQube      | Inspección       | Se ejecutó SonarQube sobre el código, documentando 2 quality issues con capturas, severidad y descripción, y se subieron a la carpeta `/inspections`. |
 | 2025-06-02        | Corrección de issues detectados por SonarQube            | Desarrollo       | Se corrigieron los 2 quality issues detectados, con commits visibles en el repositorio y se validó su resolución en la plataforma. |
-| 
