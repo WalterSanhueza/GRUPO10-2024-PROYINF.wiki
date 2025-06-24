@@ -16,9 +16,9 @@ En el plan de pruebas se diseñaron 3 pruebas de carga:
 * **Datos de entrada:** 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
 * **Método:** POST al formulario de cc.php.
 
-# Evaluación de Prueba de Carga: Inicio de Sesión Masivo (`login.php`)
+## Evaluación de Prueba de Carga: Inicio de Sesión Masivo (`login.php`)
 
-## Objetivo de la prueba
+### Objetivo de la prueba
 
 Evaluar la capacidad del sistema para autenticar múltiples usuarios al mismo tiempo sin caídas ni rechazos injustificados.  
 - Cantidad de hilos (usuarios simultáneos): **4000**  
@@ -27,7 +27,7 @@ Evaluar la capacidad del sistema para autenticar múltiples usuarios al mismo ti
 
 ---
 
-## Resultado esperado
+### Resultado esperado
 
 Se esperaba que el sistema pudiera:
 - Procesar correctamente todas las solicitudes de autenticación.
@@ -36,7 +36,7 @@ Se esperaba que el sistema pudiera:
 
 ---
 
-## Resultado obtenido
+### Resultado obtenido
 
 - Solicitudes exitosas: ~5200  
 - Solicitudes fallidas: ~2800  
@@ -45,7 +45,7 @@ Se esperaba que el sistema pudiera:
 
 ---
 
-## Análisis
+### Análisis
 
 El sistema no alcanzó completamente el resultado esperado:
 
@@ -58,7 +58,7 @@ El sistema no alcanzó completamente el resultado esperado:
 
 ---
 
-## Evaluación según la pauta del Hito 5
+### Evaluación según la pauta del Hito 5
 
 | Criterio                                                                 | Cumple |
 |--------------------------------------------------------------------------|--------|
@@ -70,7 +70,7 @@ El sistema no alcanzó completamente el resultado esperado:
 
 ---
 
-## Conclusión
+### Conclusión
 
 Aunque el sistema no cumplió completamente con el objetivo funcional de la prueba (autenticar 4000 usuarios sin fallos), el diseño, ejecución, documentación y análisis de la prueba cumplen con todos los criterios establecidos en la pauta del Hito 5.  
 Por tanto, esta sección es evaluable con nota máxima.
