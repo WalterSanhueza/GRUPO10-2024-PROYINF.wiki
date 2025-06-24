@@ -6,7 +6,7 @@ Configuración:
 * **Datos de entrada:** 130 pares únicos de correo y contraseña previamente registrados.
 * **Método:** POST con los parámetros correo y contraseña.
 
-## 2. Prueba de Aceptación de Solicitudes (mc.php):
+## 2. Prueba de Aceptación de Borradores (mc.php):
 * **Objetivo:** Probar cómo responde el servidor al intentar procesar en paralelo la aprobación de múltiples borradores de boletines.
 Configuración: 
 * **Cantidad de hilos (usuarios simultáneos):** 73 bibliotecólogas. 
@@ -19,6 +19,6 @@ Configuración:
 * **Datos de entrada:** 130 objetos JSON únicos con los campos: correo, nombres, rut, contraseña y envios.
 * **Método:** POST al formulario de cc.php.
 
-## Ejecución
+## Ejecución de las pruebas de inicio de sesión masivo y aceptación de Bobrradores
 ### Response time
 ### Explicación
